@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+aidlc/
+.claude/
+package-lock.json
+data/
+local-data/

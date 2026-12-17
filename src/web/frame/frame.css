@@ -1,0 +1,217 @@
+/* 共通の枠の見た目。2 段階の幅（360px 以上・1024px 以上）。横スクロールを出さない（BR3.7）。 */
+:root {
+  --color-text: #1f2933;
+  --color-bg: #ffffff;
+  --color-band: #1e3a5f;
+  --color-border: #9aa5b1;
+  --color-success: #1b6e3c;
+  --color-error: #b42318;
+  --color-warning: #8a5a00;
+  --color-info: #1d4f91;
+  --color-focus: #ffbf00;
+  font-family: 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* フォーカスの枠は、常に見える形にする（NFR4.1）。 */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.screen-frame {
+  min-height: 100vh;
+}
+
+.screen-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  color: #ffffff;
+  background: var(--color-band);
+}
+
+.screen-title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.screen-band-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.message-area {
+  min-height: 2.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.screen-body {
+  padding: 0.5rem 1rem 2rem;
+}
+
+.btn {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.75rem;
+  font: inherit;
+  color: var(--color-text);
+  background: #f5f7fa;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  color: #6b7785;
+  cursor: not-allowed;
+  background: #e4e7eb;
+}
+
+.btn-primary {
+  color: #ffffff;
+  background: var(--color-band);
+  border-color: var(--color-band);
+}
+
+.status-message {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.25rem;
+  border: 2px solid currentcolor;
+  border-radius: 4px;
+}
+
+.status-success {
+  color: var(--color-success);
+}
+
+.status-error {
+  color: var(--color-error);
+}
+
+.status-warning {
+  color: var(--color-warning);
+}
+
+.status-info {
+  color: var(--color-info);
+}
+
+.field-error {
+  margin: 0.25rem 0 0;
+  color: var(--color-error);
+}
+
+.list-state {
+  padding: 1rem;
+  border: 1px dashed var(--color-border);
+}
+
+.list-error {
+  color: var(--color-error);
+}
+
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgb(0 0 0 / 45%);
+}
+
+.dialog-content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: min(90vw, 28rem);
+  padding: 1rem;
+  background: var(--color-bg);
+  border: 2px solid var(--color-band);
+  border-radius: 6px;
+  transform: translate(-50%, -50%);
+}
+
+.dialog-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.dialog-warning {
+  color: var(--color-warning);
+}
+
+.dialog-actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.form-row input {
+  min-height: 2.25rem;
+  padding: 0.25rem 0.5rem;
+  font: inherit;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.login-panel {
+  max-width: 24rem;
+  padding: 1rem;
+  margin: 2rem auto;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.menu-group {
+  margin-bottom: 1rem;
+}
+
+.menu-group h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (min-width: 1024px) {
+  .screen-band,
+  .message-area,
+  .screen-body {
+    padding-right: 2rem;
+    padding-left: 2rem;
+  }
+
+  .menu-items {
+    gap: 0.75rem;
+  }
+
+  .screen-title {
+    font-size: 1.5rem;
+  }
+}

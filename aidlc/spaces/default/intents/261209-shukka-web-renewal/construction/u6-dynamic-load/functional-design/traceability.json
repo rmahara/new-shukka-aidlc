@@ -1,0 +1,84 @@
+{
+  "stage": "functional-design",
+  "unit": "u6-dynamic-load",
+  "upstream_ids": [
+    "AC5.1.1",
+    "AC5.1.2",
+    "AC5.1.3",
+    "AC5.1.4",
+    "AC5.1.5",
+    "AC5.2.1",
+    "AC5.2.2",
+    "AC5.2.3",
+    "AC5.2.4"
+  ],
+  "coverage": [
+    {
+      "id": "AC5.1.1",
+      "status": "OK",
+      "target": "BR50.2, BR50.3, BR51.1, BR51.2, BR54.2"
+    },
+    {
+      "id": "AC5.1.2",
+      "status": "OK",
+      "target": "BR52.1, BR52.2, BR52.3, BR54.4"
+    },
+    {
+      "id": "AC5.1.3",
+      "status": "OK",
+      "target": "BR52.4, BR54.4"
+    },
+    {
+      "id": "AC5.1.4",
+      "status": "OK",
+      "target": "BR52.5, BR54.3"
+    },
+    {
+      "id": "AC5.1.5",
+      "status": "OK",
+      "target": "BR51.4"
+    },
+    {
+      "id": "AC5.2.1",
+      "status": "OK",
+      "target": "BR54.1, BR54.3"
+    },
+    {
+      "id": "AC5.2.2",
+      "status": "OK",
+      "target": "BR54.2"
+    },
+    {
+      "id": "AC5.2.3",
+      "status": "OK",
+      "target": "BR53.1, BR51.3"
+    },
+    {
+      "id": "AC5.2.4",
+      "status": "OK",
+      "target": "BR54.3"
+    }
+  ],
+  "reverse": [
+    {
+      "id": "BR50.1",
+      "status": "N/A",
+      "target": "権限の規則（FR7.2。一般の利用者も動荷重を使える）"
+    },
+    {
+      "id": "BR53.2",
+      "status": "N/A",
+      "target": "u3 の口への見張りの登録（C7・ADR-007。ビンの削除の拒否 AC2.3.4 の裏付け）"
+    },
+    {
+      "id": "BR53.3",
+      "status": "N/A",
+      "target": "u5 の口への見張りの登録（C7・ADR-007。伝票の削除の拒否 AC4.2.3 の裏付け）"
+    },
+    {
+      "id": "BR55.1",
+      "status": "N/A",
+      "target": "バッチの読み出し（C6。u7 の帳票が使う。FR5.3・FR5.5 の元データ）"
+    }
+  ]
+}

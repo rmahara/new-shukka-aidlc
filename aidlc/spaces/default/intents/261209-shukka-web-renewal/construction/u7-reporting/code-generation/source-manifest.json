@@ -1,0 +1,223 @@
+{
+  "stage": "code-generation",
+  "unit": "u7-reporting",
+  "version": 1,
+  "writes": [
+    {
+      "path": "src/server/report/condition.ts"
+    },
+    {
+      "path": "src/server/report/decimal.ts"
+    },
+    {
+      "path": "src/server/report/deliveryNote.ts"
+    },
+    {
+      "path": "src/server/report/deliveryTarget.ts"
+    },
+    {
+      "path": "src/server/report/display.ts"
+    },
+    {
+      "path": "src/server/report/errors.ts"
+    },
+    {
+      "path": "src/server/report/header.ts"
+    },
+    {
+      "path": "src/server/report/index.ts"
+    },
+    {
+      "path": "src/server/report/labels.ts"
+    },
+    {
+      "path": "src/server/report/layout.ts"
+    },
+    {
+      "path": "src/server/report/limits.ts"
+    },
+    {
+      "path": "src/server/report/module.ts"
+    },
+    {
+      "path": "src/server/report/operationLog.ts"
+    },
+    {
+      "path": "src/server/report/paginate.ts"
+    },
+    {
+      "path": "src/server/report/readTransaction.ts"
+    },
+    {
+      "path": "src/server/report/reportService.ts"
+    },
+    {
+      "path": "src/server/report/routes.ts"
+    },
+    {
+      "path": "src/server/report/rowBlocks.ts"
+    },
+    {
+      "path": "src/server/report/rows.ts"
+    },
+    {
+      "path": "src/server/report/rowSpecs.ts"
+    },
+    {
+      "path": "src/server/report/schemas.ts"
+    },
+    {
+      "path": "src/server/report/slipInputs.ts"
+    },
+    {
+      "path": "src/server/report/slipSheet.ts"
+    },
+    {
+      "path": "src/server/report/sources.ts"
+    },
+    {
+      "path": "src/server/report/types.ts"
+    },
+    {
+      "path": "src/server/report/u2Gateway.ts"
+    },
+    {
+      "path": "src/server/report/unitWeighing.ts"
+    },
+    {
+      "path": "src/server/report/warnings.ts"
+    },
+    {
+      "path": "src/shared/report.ts"
+    },
+    {
+      "path": "src/web/report/api.ts"
+    },
+    {
+      "path": "src/web/report/ConditionForm.tsx"
+    },
+    {
+      "path": "src/web/report/DeliveryNoteScreen.tsx"
+    },
+    {
+      "path": "src/web/report/DeliveryNoteSheet.tsx"
+    },
+    {
+      "path": "src/web/report/paper.ts"
+    },
+    {
+      "path": "src/web/report/PaperPage.tsx"
+    },
+    {
+      "path": "src/web/report/PreviewPane.tsx"
+    },
+    {
+      "path": "src/web/report/report.css"
+    },
+    {
+      "path": "src/web/report/reportChecks.ts"
+    },
+    {
+      "path": "src/web/report/UnitWeighingScreen.tsx"
+    },
+    {
+      "path": "src/web/report/UnitWeighingSheet.tsx"
+    },
+    {
+      "path": "src/web/report/usePrintAll.ts"
+    },
+    {
+      "path": "src/web/report/useUnitWeighing.ts"
+    },
+    {
+      "path": "tests/u7/server/api.test.ts"
+    },
+    {
+      "path": "tests/u7/server/companyName.test.ts"
+    },
+    {
+      "path": "tests/u7/server/condition.test.ts"
+    },
+    {
+      "path": "tests/u7/server/display.test.ts"
+    },
+    {
+      "path": "tests/u7/server/lintRules.test.ts"
+    },
+    {
+      "path": "tests/u7/server/paginate.test.ts"
+    },
+    {
+      "path": "tests/u7/server/queries.test.ts"
+    },
+    {
+      "path": "tests/u7/server/rounding.test.ts"
+    },
+    {
+      "path": "tests/u7/server/startup.test.ts"
+    },
+    {
+      "path": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "path": "tests/u7/server/webChecks.test.ts"
+    },
+    {
+      "path": "tests/u7/support/harness.ts"
+    },
+    {
+      "path": "tests/u7/support/rowKinds.ts"
+    },
+    {
+      "path": "tests/u7/support/seedReportData.ts"
+    },
+    {
+      "path": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "path": "tests/u7/web/deliveryNote.test.tsx"
+    },
+    {
+      "path": "tests/u7/web/menu.test.tsx"
+    },
+    {
+      "path": "tests/u7/web/support.tsx"
+    },
+    {
+      "path": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "path": "src/server/logger.ts"
+    },
+    {
+      "path": "src/server/app.ts"
+    },
+    {
+      "path": "src/server/main.ts"
+    },
+    {
+      "path": "src/web/App.tsx"
+    },
+    {
+      "path": "src/web/slip/deliveryNote.ts"
+    },
+    {
+      "path": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "path": "tests/u5/web/support.tsx"
+    },
+    {
+      "path": "eslint.config.js"
+    },
+    {
+      "path": "vitest.config.ts"
+    },
+    {
+      "path": "tsconfig.server.json"
+    },
+    {
+      "path": "tsconfig.web.json"
+    }
+  ]
+}

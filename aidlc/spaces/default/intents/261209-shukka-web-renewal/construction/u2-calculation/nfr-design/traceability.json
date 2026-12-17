@@ -1,0 +1,18 @@
+{
+  "stage": "nfr-design",
+  "unit": "u2-calculation",
+  "upstream_ids": ["NFR1.3","NFR1.4","NFR1.5","NFR8.21","NFR1.6","NFR2.1","NFR5.2","NFR6.3","NFR8.22","NFR8.23","NFR9.1"],
+  "coverage": [
+    { "id": "NFR1.3", "status": "OK", "target": "security-design.md §1（専用の計算の設定 decimalContext）・§2（formatDecimal）" },
+    { "id": "NFR1.4", "status": "OK", "target": "security-design.md §1（丸めの関数 round を 1 か所に置く）" },
+    { "id": "NFR1.5", "status": "OK", "target": "security-design.md §1（丸めの前に丸めない）・§3（有効数字 28 桁以内の入力）・§8（境界値のテスト）" },
+    { "id": "NFR1.6", "status": "OK", "target": "security-design.md §1（入力の並びに依存しない・入力を書き換えない）" },
+    { "id": "NFR2.1", "status": "OK", "target": "security-design.md §5（状態を持たない）・logical-components.md §3・§4" },
+    { "id": "NFR5.2", "status": "OK", "target": "security-design.md §8（架空の値だけでテストする）" },
+    { "id": "NFR6.3", "status": "OK", "target": "security-design.md §8（規則ごとのテスト）・§9（vitest.config.ts の追加と src/calc の 80% の下限）" },
+    { "id": "NFR8.21", "status": "OK", "target": "security-design.md §3（検査の 3 段階）・§4（例外を出さない）" },
+    { "id": "NFR8.22", "status": "OK", "target": "security-design.md §3（固定の文だけ・値を含めない）・§5（入出力を持たない）・§7" },
+    { "id": "NFR8.23", "status": "OK", "target": "security-design.md §6（依存の守り）・§7" },
+    { "id": "NFR9.1", "status": "OK", "target": "security-design.md §8（時間のテスト）・§9（timing の実行への追加）" }
+  ]
+}

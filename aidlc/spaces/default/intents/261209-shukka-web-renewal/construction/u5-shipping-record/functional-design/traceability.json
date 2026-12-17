@@ -1,0 +1,79 @@
+{
+  "stage": "functional-design",
+  "unit": "u5-shipping-record",
+  "upstream_ids": [
+    "AC4.1.1",
+    "AC4.1.2",
+    "AC4.1.3",
+    "AC4.1.4",
+    "AC4.2.1",
+    "AC4.2.2",
+    "AC4.2.3",
+    "AC4.2.4",
+    "AC4.2.5"
+  ],
+  "coverage": [
+    {
+      "id": "AC4.1.1",
+      "status": "OK",
+      "target": "BR40.2, BR40.3, BR41.1, BR41.2, BR44.2"
+    },
+    {
+      "id": "AC4.1.2",
+      "status": "OK",
+      "target": "BR45.1"
+    },
+    {
+      "id": "AC4.1.3",
+      "status": "OK",
+      "target": "BR40.2"
+    },
+    {
+      "id": "AC4.1.4",
+      "status": "OK",
+      "target": "BR41.4"
+    },
+    {
+      "id": "AC4.2.1",
+      "status": "OK",
+      "target": "BR44.1, BR46.1"
+    },
+    {
+      "id": "AC4.2.2",
+      "status": "OK",
+      "target": "BR42.1, BR44.2"
+    },
+    {
+      "id": "AC4.2.3",
+      "status": "OK",
+      "target": "BR43.1"
+    },
+    {
+      "id": "AC4.2.4",
+      "status": "OK",
+      "target": "BR41.3"
+    },
+    {
+      "id": "AC4.2.5",
+      "status": "OK",
+      "target": "BR45.2"
+    }
+  ],
+  "reverse": [
+    {
+      "id": "BR40.1",
+      "status": "N/A",
+      "target": "権限の規則（FR7.2。一般の利用者も出荷実績を使える）"
+    },
+    {
+      "id": "BR43.2",
+      "status": "N/A",
+      "target": "u4 の口への見張りの登録（C7・ADR-007。u4 の AC3.2.3 の裏付け）"
+    },
+    {
+      "id": "BR43.3",
+      "status": "N/A",
+      "target": "伝票の使用状況の口（C7・ADR-007。AC4.2.3 の裏付け）"
+    }
+  ]
+}

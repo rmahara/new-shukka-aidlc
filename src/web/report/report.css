@@ -1,0 +1,235 @@
+/* 帳票の画面（S-5・S-5a）。紙面は、画像でなく、文字と表で作る。位置と文字の大きさは近似（旧システムの規則を写す）。 */
+.report-condition {
+  display: grid;
+  gap: 0.75rem;
+}
+.report-fieldset {
+  border: 1px solid #888;
+  padding: 0.5rem 0.75rem;
+}
+.report-toolbar {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 0.5rem 0;
+  flex-wrap: wrap;
+}
+.report-warnings ul {
+  margin: 0.25rem 0 0.5rem 1.25rem;
+}
+.report-pages {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+}
+.paper-frame {
+  width: 100%;
+  overflow: auto;
+  background: #e8e8e8;
+  padding: 0.75rem;
+  box-sizing: border-box;
+}
+.paper-scaler {
+  margin: 0 auto;
+}
+.paper {
+  background: #fff;
+  color: #000;
+  transform-origin: top left;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.4);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.uw-sheet {
+  padding: 8mm 7mm;
+  font-size: 7pt;
+  line-height: 1.2;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+}
+.uw-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.uw-title {
+  font-size: 14pt;
+  margin: 0;
+}
+.uw-top-right {
+  display: flex;
+  gap: 4mm;
+}
+.uw-header {
+  position: relative;
+  height: 18mm;
+  border: 1px solid #000;
+}
+.uw-header-item {
+  position: absolute;
+  height: 25%;
+  box-sizing: border-box;
+  border: 1px solid #000;
+  display: flex;
+  gap: 2mm;
+  padding: 0 1mm;
+  align-items: center;
+}
+.uw-header-name {
+  white-space: pre;
+  font-size: 6pt;
+}
+.uw-table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+}
+.uw-table th,
+.uw-table td {
+  border: 1px solid #000;
+  padding: 0 1mm;
+  height: calc(1.35mm * 3 * var(--row-scale, 1));
+  white-space: nowrap;
+  overflow: hidden;
+}
+.uw-cell {
+  text-align: right;
+}
+.uw-merged {
+  text-align: center;
+}
+.uw-failed {
+  font-weight: bold;
+  outline: 2px solid #000;
+  outline-offset: -2px;
+}
+.uw-sublabel {
+  margin-left: 1mm;
+  font-size: 6pt;
+}
+.uw-binsymbol {
+  display: block;
+  font-weight: normal;
+}
+.uw-formula {
+  columns: 2;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 6pt;
+}
+
+.dn-sheet {
+  padding: 6mm 8mm;
+  font-size: 8pt;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5mm;
+  position: relative;
+}
+.dn-title {
+  text-align: center;
+  font-size: 14pt;
+  margin: 0;
+}
+.dn-top-right {
+  position: absolute;
+  top: 6mm;
+  right: 8mm;
+  border: 1.6px solid #000;
+  padding: 1mm 2mm;
+}
+.dn-addressee {
+  font-size: 12pt;
+  margin: 0;
+  border-bottom: 1px solid #000;
+  width: 60mm;
+}
+.dn-company {
+  margin: 0;
+}
+.dn-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1mm 4mm;
+}
+.dn-field {
+  display: flex;
+  gap: 2mm;
+  border-bottom: 0.7px solid #000;
+}
+.dn-name {
+  font-size: 7pt;
+}
+.dn-value {
+  font-size: 9pt;
+}
+.dn-mix-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.dn-mix-table th,
+.dn-mix-table td {
+  border: 0.7px solid #000;
+  font-size: 7pt;
+  text-align: right;
+  padding: 0 1mm;
+}
+.dn-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+}
+.dn-stamps {
+  display: flex;
+  gap: 2mm;
+}
+.dn-stamp {
+  border: 1.6px solid #000;
+  width: 20mm;
+  height: 16mm;
+  font-size: 6pt;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+@media print {
+  .screen-band,
+  .message-area,
+  .report-condition,
+  .report-toolbar,
+  .report-warnings,
+  .list-state,
+  .master-actions {
+    display: none !important;
+  }
+  .paper-frame {
+    padding: 0;
+    background: none;
+    overflow: visible;
+  }
+  .paper-scaler {
+    width: auto !important;
+    height: auto !important;
+  }
+  .paper {
+    transform: none !important;
+    box-shadow: none;
+    page-break-after: always;
+  }
+  .report-pages {
+    display: block;
+  }
+}

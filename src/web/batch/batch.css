@@ -1,0 +1,48 @@
+/* u6 動荷重（S-4）の見た目。u1 の frame.css・u3 の master.css の部品の上に、最小限だけ足す。 */
+
+.batch-date-select {
+  max-width: 24rem;
+  margin-bottom: 0.75rem;
+}
+
+.batch-state {
+  white-space: nowrap;
+}
+
+/* 明細は幅が足りなければ横にスクロールする。 */
+.batch-lines-wrap {
+  max-width: 100%;
+  margin: 0.75rem 0;
+  overflow-x: auto;
+}
+
+.batch-lines input {
+  width: 8rem;
+}
+
+/* 幅 1024px 未満は、1 件ずつのカード。選んだカードは、枠と太字で示す。 */
+.batch-cards {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.batch-card {
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.batch-card p {
+  margin: 0.125rem 0;
+}
+
+.batch-card-title {
+  font-weight: bold;
+}
+
+.batch-card[aria-selected='true'] {
+  outline: 2px solid var(--color-border);
+}

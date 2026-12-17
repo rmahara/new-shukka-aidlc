@@ -1,0 +1,278 @@
+{
+  "stage": "nfr-design",
+  "unit": "u8-dev-tools",
+  "upstream_ids": [
+    "NFR8.66",
+    "NFR7.49",
+    "NFR9.26",
+    "NFR2.16",
+    "NFR1.13",
+    "NFR6.8",
+    "NFR5.7",
+    "NFR8.67",
+    "NFR8.68",
+    "NFR8.69",
+    "NFR8.71",
+    "NFR8.70",
+    "NFR8.72",
+    "NFR7.53",
+    "NFR8.73",
+    "NFR8.74",
+    "NFR8.75",
+    "NFR8.76",
+    "NFR8.77",
+    "NFR1.14",
+    "NFR1.15",
+    "NFR1.16",
+    "NFR2.17",
+    "NFR2.18",
+    "NFR2.19",
+    "NFR2.21",
+    "NFR2.20",
+    "NFR7.57",
+    "NFR7.50",
+    "NFR7.51",
+    "NFR7.52",
+    "NFR7.54",
+    "NFR7.55",
+    "NFR3.12",
+    "NFR7.56",
+    "NFR7.58",
+    "NFR9.27",
+    "NFR9.28",
+    "NFR9.29",
+    "NFR9.20",
+    "NFR9.23",
+    "NFR4.8",
+    "NFR6.9",
+    "NFR6.10",
+    "NFR9.21"
+  ],
+  "coverage": [
+    {
+      "id": "NFR8.66",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR7.49",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR9.26",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR2.16",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR1.13",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR6.8",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR5.7",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR8.67",
+      "status": "OK",
+      "target": "security-design §5.2, §7, §14"
+    },
+    {
+      "id": "NFR8.68",
+      "status": "OK",
+      "target": "security-design §6.2, §14"
+    },
+    {
+      "id": "NFR8.69",
+      "status": "OK",
+      "target": "security-design §5.1, §14"
+    },
+    {
+      "id": "NFR8.71",
+      "status": "OK",
+      "target": "security-design §5.2, §11, §14"
+    },
+    {
+      "id": "NFR8.70",
+      "status": "OK",
+      "target": "security-design §5.2, §14"
+    },
+    {
+      "id": "NFR8.72",
+      "status": "OK",
+      "target": "security-design §8, §14"
+    },
+    {
+      "id": "NFR7.53",
+      "status": "OK",
+      "target": "security-design §6.5, §14"
+    },
+    {
+      "id": "NFR8.73",
+      "status": "OK",
+      "target": "security-design §11, §14"
+    },
+    {
+      "id": "NFR8.74",
+      "status": "OK",
+      "target": "security-design §2, §14"
+    },
+    {
+      "id": "NFR8.75",
+      "status": "OK",
+      "target": "security-design §5.1, §13, §14"
+    },
+    {
+      "id": "NFR8.76",
+      "status": "OK",
+      "target": "security-design §6.2, §14"
+    },
+    {
+      "id": "NFR8.77",
+      "status": "OK",
+      "target": "security-design §3, §8, §14"
+    },
+    {
+      "id": "NFR1.14",
+      "status": "OK",
+      "target": "security-design §5.4, §14"
+    },
+    {
+      "id": "NFR1.15",
+      "status": "OK",
+      "target": "security-design §5.4, §14"
+    },
+    {
+      "id": "NFR1.16",
+      "status": "OK",
+      "target": "security-design §5.3, §5.4, §14"
+    },
+    {
+      "id": "NFR2.17",
+      "status": "OK",
+      "target": "security-design §5.3, §14"
+    },
+    {
+      "id": "NFR2.18",
+      "status": "OK",
+      "target": "security-design §5.5, §14"
+    },
+    {
+      "id": "NFR2.19",
+      "status": "OK",
+      "target": "security-design §5.1, §5.5, §14"
+    },
+    {
+      "id": "NFR2.21",
+      "status": "OK",
+      "target": "security-design §5.5, §14"
+    },
+    {
+      "id": "NFR2.20",
+      "status": "OK",
+      "target": "security-design §5.2, §10, §14"
+    },
+    {
+      "id": "NFR7.57",
+      "status": "OK",
+      "target": "security-design §6.3, §14"
+    },
+    {
+      "id": "NFR7.50",
+      "status": "OK",
+      "target": "security-design §7, §14"
+    },
+    {
+      "id": "NFR7.51",
+      "status": "OK",
+      "target": "security-design §6.4, §14"
+    },
+    {
+      "id": "NFR7.52",
+      "status": "OK",
+      "target": "security-design §6.4, §14"
+    },
+    {
+      "id": "NFR7.54",
+      "status": "OK",
+      "target": "security-design §6.1, §10, §14"
+    },
+    {
+      "id": "NFR7.55",
+      "status": "OK",
+      "target": "security-design §4, §6.1, §6.4, §14"
+    },
+    {
+      "id": "NFR3.12",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR7.56",
+      "status": "OK",
+      "target": "security-design §6.1, §6.4, §14"
+    },
+    {
+      "id": "NFR7.58",
+      "status": "OK",
+      "target": "security-design §6.4, §14"
+    },
+    {
+      "id": "NFR9.27",
+      "status": "OK",
+      "target": "security-design §9, §14"
+    },
+    {
+      "id": "NFR9.28",
+      "status": "OK",
+      "target": "security-design §9, §14"
+    },
+    {
+      "id": "NFR9.29",
+      "status": "OK",
+      "target": "security-design §9, §14"
+    },
+    {
+      "id": "NFR9.20",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR9.23",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    },
+    {
+      "id": "NFR4.8",
+      "status": "OK",
+      "target": "security-design §7, §11, §14"
+    },
+    {
+      "id": "NFR6.9",
+      "status": "OK",
+      "target": "security-design §11, §12, §14"
+    },
+    {
+      "id": "NFR6.10",
+      "status": "OK",
+      "target": "security-design §13, §14"
+    },
+    {
+      "id": "NFR9.21",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。この設計の文書では、u7 の既存の設計・実装の参照として名前が出るだけで、u8 は、その設計をそのまま使う"
+    }
+  ]
+}

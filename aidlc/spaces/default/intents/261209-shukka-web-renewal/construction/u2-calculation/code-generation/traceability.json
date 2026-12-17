@@ -1,0 +1,392 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-calculation",
+  "upstream_ids": [
+    "AC2.2.1",
+    "AC2.2.2",
+    "AC2.2.3",
+    "AC2.2.4",
+    "AC2.2.5",
+    "AC2.2.6",
+    "AC6.1.1",
+    "AC6.1.2",
+    "AC6.1.3",
+    "AC6.1.4",
+    "AC6.1.5",
+    "AC6.1.6",
+    "AC6.1.7",
+    "AC6.2.1",
+    "AC6.2.2",
+    "AC6.2.3",
+    "AC6.2.4",
+    "AC6.2.5",
+    "NFR1.3",
+    "NFR1.4",
+    "NFR1.5",
+    "NFR8.21",
+    "NFR1.6",
+    "NFR2.1",
+    "NFR5.2",
+    "NFR6.3",
+    "NFR8.22",
+    "NFR8.23",
+    "NFR9.1",
+    "BR20.1",
+    "BR20.2",
+    "BR27.1",
+    "BR20.3",
+    "BR21.5",
+    "BR26.1",
+    "BR26.3",
+    "BR24.3",
+    "BR23.4",
+    "BR25.1",
+    "BR25.3",
+    "BR20.4",
+    "BR20.5",
+    "BR23.1",
+    "BR23.2",
+    "BR24.1",
+    "BR25.2",
+    "BR20.6",
+    "BR21.1",
+    "BR21.2",
+    "BR21.3",
+    "BR21.4",
+    "BR21.6",
+    "BR21.7",
+    "BR22.1",
+    "BR22.4",
+    "BR22.2",
+    "BR22.3",
+    "BR23.3",
+    "BR23.5",
+    "BR24.2",
+    "BR24.4",
+    "BR24.5",
+    "BR26.2",
+    "BR26.4"
+  ],
+  "coverage": [
+    {
+      "id": "AC2.2.1",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "AC2.2.2",
+      "status": "OK",
+      "target": "tests/u2/reflect.test.ts"
+    },
+    {
+      "id": "AC2.2.3",
+      "status": "OK",
+      "target": "tests/u2/reflect.test.ts"
+    },
+    {
+      "id": "AC2.2.4",
+      "status": "OK",
+      "target": "tests/u2/reflect.test.ts"
+    },
+    {
+      "id": "AC2.2.5",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "AC2.2.6",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "AC6.1.1",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "AC6.1.2",
+      "status": "OK",
+      "target": "tests/u2/columns.test.ts"
+    },
+    {
+      "id": "AC6.1.3",
+      "status": "OK",
+      "target": "tests/u2/forward.test.ts"
+    },
+    {
+      "id": "AC6.1.4",
+      "status": "OK",
+      "target": "tests/u2/judge.test.ts"
+    },
+    {
+      "id": "AC6.1.5",
+      "status": "OK",
+      "target": "tests/u2/backward.test.ts"
+    },
+    {
+      "id": "AC6.1.6",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "AC6.1.7",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "AC6.2.1",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "AC6.2.2",
+      "status": "OK",
+      "target": "tests/u2/deliveryNote.test.ts"
+    },
+    {
+      "id": "AC6.2.3",
+      "status": "OK",
+      "target": "tests/u2/deliveryNote.test.ts"
+    },
+    {
+      "id": "AC6.2.4",
+      "status": "OK",
+      "target": "tests/u2/deliveryNote.test.ts"
+    },
+    {
+      "id": "AC6.2.5",
+      "status": "N/A",
+      "target": "u2 の対象外（マスタの保存・画面・帳票の印刷は u3・u7 の分）"
+    },
+    {
+      "id": "NFR1.3",
+      "status": "OK",
+      "target": "src/calc/decimalContext.ts"
+    },
+    {
+      "id": "NFR1.4",
+      "status": "OK",
+      "target": "src/calc/decimalContext.ts"
+    },
+    {
+      "id": "NFR1.5",
+      "status": "OK",
+      "target": "src/calc/decimalContext.ts"
+    },
+    {
+      "id": "NFR8.21",
+      "status": "OK",
+      "target": "src/calc/decimalContext.ts"
+    },
+    {
+      "id": "NFR1.6",
+      "status": "OK",
+      "target": "src/calc/decimalContext.ts"
+    },
+    {
+      "id": "NFR2.1",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "NFR5.2",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "NFR6.3",
+      "status": "OK",
+      "target": "vitest.config.ts"
+    },
+    {
+      "id": "NFR8.22",
+      "status": "OK",
+      "target": "tests/u2/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.23",
+      "status": "OK",
+      "target": "tests/u2/lintRules.test.ts"
+    },
+    {
+      "id": "NFR9.1",
+      "status": "OK",
+      "target": "tests/u2/timing/performance.test.ts"
+    },
+    {
+      "id": "BR20.1",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "BR20.2",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "BR27.1",
+      "status": "OK",
+      "target": "src/calc/formatDecimal.ts"
+    },
+    {
+      "id": "BR20.3",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "BR21.5",
+      "status": "OK",
+      "target": "src/calc/reflect.ts"
+    },
+    {
+      "id": "BR26.1",
+      "status": "OK",
+      "target": "src/calc/deliveryNote.ts"
+    },
+    {
+      "id": "BR26.3",
+      "status": "OK",
+      "target": "src/calc/deliveryNote.ts"
+    },
+    {
+      "id": "BR24.3",
+      "status": "OK",
+      "target": "src/calc/judge.ts"
+    },
+    {
+      "id": "BR23.4",
+      "status": "OK",
+      "target": "src/calc/forward.ts"
+    },
+    {
+      "id": "BR25.1",
+      "status": "OK",
+      "target": "src/calc/backward.ts"
+    },
+    {
+      "id": "BR25.3",
+      "status": "OK",
+      "target": "src/calc/backward.ts"
+    },
+    {
+      "id": "BR20.4",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "BR20.5",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "BR23.1",
+      "status": "OK",
+      "target": "src/calc/forward.ts"
+    },
+    {
+      "id": "BR23.2",
+      "status": "OK",
+      "target": "src/calc/forward.ts"
+    },
+    {
+      "id": "BR24.1",
+      "status": "OK",
+      "target": "src/calc/judge.ts"
+    },
+    {
+      "id": "BR25.2",
+      "status": "OK",
+      "target": "src/calc/backward.ts"
+    },
+    {
+      "id": "BR20.6",
+      "status": "OK",
+      "target": "src/calc/validate.ts"
+    },
+    {
+      "id": "BR21.1",
+      "status": "OK",
+      "target": "src/calc/reflect.ts"
+    },
+    {
+      "id": "BR21.2",
+      "status": "OK",
+      "target": "src/calc/reflect.ts"
+    },
+    {
+      "id": "BR21.3",
+      "status": "OK",
+      "target": "src/calc/reflect.ts"
+    },
+    {
+      "id": "BR21.4",
+      "status": "OK",
+      "target": "src/calc/reflect.ts"
+    },
+    {
+      "id": "BR21.6",
+      "status": "OK",
+      "target": "src/calc/reflect.ts"
+    },
+    {
+      "id": "BR21.7",
+      "status": "OK",
+      "target": "src/calc/reflect.ts"
+    },
+    {
+      "id": "BR22.1",
+      "status": "OK",
+      "target": "src/calc/columns.ts"
+    },
+    {
+      "id": "BR22.4",
+      "status": "OK",
+      "target": "src/calc/columns.ts"
+    },
+    {
+      "id": "BR22.2",
+      "status": "OK",
+      "target": "src/calc/columns.ts"
+    },
+    {
+      "id": "BR22.3",
+      "status": "OK",
+      "target": "src/calc/columns.ts"
+    },
+    {
+      "id": "BR23.3",
+      "status": "OK",
+      "target": "src/calc/forward.ts"
+    },
+    {
+      "id": "BR23.5",
+      "status": "OK",
+      "target": "src/calc/forward.ts"
+    },
+    {
+      "id": "BR24.2",
+      "status": "OK",
+      "target": "src/calc/judge.ts"
+    },
+    {
+      "id": "BR24.4",
+      "status": "OK",
+      "target": "src/calc/judge.ts"
+    },
+    {
+      "id": "BR24.5",
+      "status": "OK",
+      "target": "src/calc/judge.ts"
+    },
+    {
+      "id": "BR26.2",
+      "status": "OK",
+      "target": "src/calc/deliveryNote.ts"
+    },
+    {
+      "id": "BR26.4",
+      "status": "OK",
+      "target": "src/calc/deliveryNote.ts"
+    }
+  ]
+}

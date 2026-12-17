@@ -1,0 +1,578 @@
+{
+  "stage": "code-generation",
+  "unit": "u7-reporting",
+  "upstream_ids": [
+    "AC6.1.1",
+    "AC6.1.2",
+    "AC6.1.3",
+    "AC6.1.4",
+    "AC6.1.5",
+    "AC6.1.6",
+    "AC6.1.7",
+    "AC6.2.1",
+    "AC6.2.2",
+    "AC6.2.3",
+    "AC6.2.4",
+    "AC6.2.5",
+    "NFR9.20",
+    "NFR9.21",
+    "NFR9.12",
+    "NFR9.1",
+    "NFR9.22",
+    "NFR9.23",
+    "NFR9.24",
+    "NFR9.25",
+    "NFR9.26",
+    "NFR3.10",
+    "NFR3.11",
+    "NFR3.12",
+    "NFR7.48",
+    "NFR4.7",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR7.43",
+    "NFR8.1",
+    "NFR8.20",
+    "NFR8.24",
+    "NFR8.31",
+    "NFR8.43",
+    "NFR8.48",
+    "NFR8.51",
+    "NFR8.56",
+    "NFR8.59",
+    "NFR8.60",
+    "NFR8.13",
+    "NFR8.44",
+    "NFR8.61",
+    "NFR8.62",
+    "NFR7.44",
+    "NFR8.8",
+    "NFR8.19",
+    "NFR8.63",
+    "NFR8.65",
+    "NFR7.42",
+    "NFR9.15",
+    "NFR2.15",
+    "NFR2.16",
+    "NFR7.2",
+    "NFR2.14",
+    "NFR7.45",
+    "NFR7.8",
+    "NFR7.46",
+    "NFR7.47",
+    "NFR7.39",
+    "NFR7.31",
+    "NFR7.49",
+    "NFR7.9",
+    "NFR1.12",
+    "NFR1.13",
+    "NFR6.8",
+    "BR63.2",
+    "BR60.2",
+    "BR60.1",
+    "BR61.3",
+    "BR60.3",
+    "BR60.4",
+    "BR66.1",
+    "BR66.2",
+    "BR61.2",
+    "BR61.1",
+    "BR64.1",
+    "BR61.4",
+    "BR62.1",
+    "BR62.3",
+    "BR62.2",
+    "BR63.1",
+    "BR66.3",
+    "BR63.3",
+    "BR63.4",
+    "BR63.5",
+    "BR64.2",
+    "BR65.1",
+    "BR65.2",
+    "BR65.3",
+    "BR65.4",
+    "NFR5.7",
+    "NFR8.64",
+    "NFR8.66",
+    "AC2.4.2",
+    "AC2.4.4"
+  ],
+  "coverage": [
+    {
+      "id": "AC6.1.1",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "AC6.1.2",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "AC6.1.3",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "AC6.1.4",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "AC6.1.5",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "AC6.1.6",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "AC6.1.7",
+      "status": "OK",
+      "target": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "id": "AC6.2.1",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "AC6.2.2",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "AC6.2.3",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "AC6.2.4",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "AC6.2.5",
+      "status": "OK",
+      "target": "tests/u7/web/deliveryNote.test.tsx"
+    },
+    {
+      "id": "NFR9.20",
+      "status": "OK",
+      "target": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.21",
+      "status": "OK",
+      "target": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.12",
+      "status": "OK",
+      "target": "tests/u7/server/queries.test.ts"
+    },
+    {
+      "id": "NFR9.1",
+      "status": "OK",
+      "target": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.22",
+      "status": "OK",
+      "target": "tests/u7/server/queries.test.ts"
+    },
+    {
+      "id": "NFR9.23",
+      "status": "OK",
+      "target": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.24",
+      "status": "OK",
+      "target": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.25",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "NFR9.26",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "NFR3.10",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "NFR3.11",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "NFR3.12",
+      "status": "N/A",
+      "target": "位置の近似（旧システムの印刷結果との見比べ）は、ブラウザの印刷プレビューでの手の確認でしか確かめられない。数値・行・ページ分けの厳密さは NFR7.48 の paginate.test.ts が見張る（unit-test-instructions.md の手の確認の手順 4。Build and Test で行う）"
+    },
+    {
+      "id": "NFR7.48",
+      "status": "OK",
+      "target": "tests/u7/server/paginate.test.ts"
+    },
+    {
+      "id": "NFR4.7",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "NFR7.43",
+      "status": "N/A",
+      "target": "帳票は 1 つのプロセスで同期に作り、同時の操作の専用のテストは持たない（設計で、利用者は 2 人で同時の操作は少ないとした。読み出しの一貫性は NFR2.15 の対象）"
+    },
+    {
+      "id": "NFR8.1",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.20",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.24",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.31",
+      "status": "OK",
+      "target": "tests/u7/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.43",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.48",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.51",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.56",
+      "status": "OK",
+      "target": "tests/u7/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.59",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.60",
+      "status": "OK",
+      "target": "tests/u7/server/condition.test.ts"
+    },
+    {
+      "id": "NFR8.13",
+      "status": "OK",
+      "target": "tests/u7/server/condition.test.ts"
+    },
+    {
+      "id": "NFR8.44",
+      "status": "OK",
+      "target": "tests/u7/server/condition.test.ts"
+    },
+    {
+      "id": "NFR8.61",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.62",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.44",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.8",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.19",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.63",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.65",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.42",
+      "status": "OK",
+      "target": "tests/u7/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.15",
+      "status": "OK",
+      "target": "tests/u7/server/queries.test.ts"
+    },
+    {
+      "id": "NFR2.15",
+      "status": "OK",
+      "target": "tests/u7/server/queries.test.ts"
+    },
+    {
+      "id": "NFR2.16",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.2",
+      "status": "OK",
+      "target": "tests/u7/server/startup.test.ts"
+    },
+    {
+      "id": "NFR2.14",
+      "status": "N/A",
+      "target": "別の接続（取り込み u8）が書くときは、アプリを止めて行う使い方を前提にする（使い方の前提）。専用のテストはない（code-summary.md の「実行していないテスト・未確認のこと」を参照）"
+    },
+    {
+      "id": "NFR7.45",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "NFR7.8",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "NFR7.46",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "NFR7.47",
+      "status": "OK",
+      "target": "tests/u7/server/startup.test.ts"
+    },
+    {
+      "id": "NFR7.39",
+      "status": "OK",
+      "target": "tests/u7/server/startup.test.ts"
+    },
+    {
+      "id": "NFR7.31",
+      "status": "OK",
+      "target": "tests/u7/server/startup.test.ts"
+    },
+    {
+      "id": "NFR7.49",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "NFR7.9",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "NFR1.12",
+      "status": "OK",
+      "target": "tests/u7/server/rounding.test.ts"
+    },
+    {
+      "id": "NFR1.13",
+      "status": "OK",
+      "target": "tests/u7/server/display.test.ts"
+    },
+    {
+      "id": "NFR6.8",
+      "status": "N/A",
+      "target": "行カバレッジの下限は、設定（`vitest.config.ts`）と `npm run check` の実行で確かめる。単一のテストファイルでは検証されない（結果は code-summary.md のテストの節）"
+    },
+    {
+      "id": "BR63.2",
+      "status": "OK",
+      "target": "tests/u7/server/display.test.ts"
+    },
+    {
+      "id": "BR60.2",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "BR60.1",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "BR61.3",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "BR60.3",
+      "status": "OK",
+      "target": "tests/u7/server/queries.test.ts"
+    },
+    {
+      "id": "BR60.4",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "BR66.1",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "BR66.2",
+      "status": "OK",
+      "target": "tests/u7/web/deliveryNote.test.tsx"
+    },
+    {
+      "id": "BR61.2",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "BR61.1",
+      "status": "OK",
+      "target": "tests/u7/server/condition.test.ts"
+    },
+    {
+      "id": "BR64.1",
+      "status": "OK",
+      "target": "tests/u7/server/paginate.test.ts"
+    },
+    {
+      "id": "BR61.4",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "BR62.1",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "BR62.3",
+      "status": "OK",
+      "target": "tests/u7/server/display.test.ts"
+    },
+    {
+      "id": "BR62.2",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "BR63.1",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "BR66.3",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "BR63.3",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "BR63.4",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "BR63.5",
+      "status": "OK",
+      "target": "tests/u7/server/display.test.ts"
+    },
+    {
+      "id": "BR64.2",
+      "status": "OK",
+      "target": "tests/u7/web/unitWeighing.test.tsx"
+    },
+    {
+      "id": "BR65.1",
+      "status": "OK",
+      "target": "tests/u7/server/condition.test.ts"
+    },
+    {
+      "id": "BR65.2",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "BR65.3",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "BR65.4",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR5.7",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.64",
+      "status": "OK",
+      "target": "tests/u7/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.66",
+      "status": "OK",
+      "target": "tests/u7/server/unitWeighing.test.ts"
+    },
+    {
+      "id": "AC2.4.2",
+      "status": "OK",
+      "target": "tests/u7/server/companyName.test.ts"
+    },
+    {
+      "id": "AC2.4.4",
+      "status": "OK",
+      "target": "tests/u7/server/companyName.test.ts"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-calculation",
+  "version": 1,
+  "writes": [
+    {
+      "path": "src/calc/"
+    },
+    {
+      "path": "src/calc/parseDecimal.ts"
+    },
+    {
+      "path": "src/calc/common.ts"
+    },
+    {
+      "path": "src/calc/backward.ts"
+    },
+    {
+      "path": "src/calc/forward.ts"
+    },
+    {
+      "path": "src/calc/formatDecimal.ts"
+    },
+    {
+      "path": "tests/u2/"
+    },
+    {
+      "path": "package.json"
+    },
+    {
+      "path": "package-lock.json"
+    },
+    {
+      "path": "tsconfig.server.json"
+    },
+    {
+      "path": "eslint.config.js"
+    },
+    {
+      "path": "vitest.config.ts"
+    },
+    {
+      "path": "README.md"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "stage": "code-generation",
+  "unit": "u4-shipping-plan",
+  "version": 1,
+  "writes": [
+    {
+      "path": "src/server/plan/guards.ts"
+    },
+    {
+      "path": "src/server/plan/index.ts"
+    },
+    {
+      "path": "src/server/plan/limits.ts"
+    },
+    {
+      "path": "src/server/plan/module.ts"
+    },
+    {
+      "path": "src/server/plan/numbering.ts"
+    },
+    {
+      "path": "src/server/plan/operationLog.ts"
+    },
+    {
+      "path": "src/server/plan/planKey.ts"
+    },
+    {
+      "path": "src/server/plan/planService.ts"
+    },
+    {
+      "path": "src/server/plan/planStore.ts"
+    },
+    {
+      "path": "src/server/plan/planTarget.ts"
+    },
+    {
+      "path": "src/server/plan/portCheck.ts"
+    },
+    {
+      "path": "src/server/plan/reference.ts"
+    },
+    {
+      "path": "src/server/plan/routes.ts"
+    },
+    {
+      "path": "src/server/plan/schemas.ts"
+    },
+    {
+      "path": "src/server/plan/today.ts"
+    },
+    {
+      "path": "src/server/plan/types.ts"
+    },
+    {
+      "path": "src/server/plan/usageCounts.ts"
+    },
+    {
+      "path": "src/server/plan/usagePort.ts"
+    },
+    {
+      "path": "src/server/plan/validatePlanInput.ts"
+    },
+    {
+      "path": "src/web/plan/api.ts"
+    },
+    {
+      "path": "src/web/plan/plan.css"
+    },
+    {
+      "path": "src/web/plan/planChecks.ts"
+    },
+    {
+      "path": "src/web/plan/PlanFields.tsx"
+    },
+    {
+      "path": "src/web/plan/PlanList.tsx"
+    },
+    {
+      "path": "src/web/plan/PlansScreen.tsx"
+    },
+    {
+      "path": "src/web/plan/types.ts"
+    },
+    {
+      "path": "src/web/plan/usePlanData.ts"
+    },
+    {
+      "path": "src/web/plan/usePlanEditor.ts"
+    },
+    {
+      "path": "tests/u4/server/api.test.ts"
+    },
+    {
+      "path": "tests/u4/server/concurrency.test.ts"
+    },
+    {
+      "path": "tests/u4/server/guard.test.ts"
+    },
+    {
+      "path": "tests/u4/server/lintRules.test.ts"
+    },
+    {
+      "path": "tests/u4/server/logging.test.ts"
+    },
+    {
+      "path": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "path": "tests/u4/server/reference.test.ts"
+    },
+    {
+      "path": "tests/u4/server/schema.test.ts"
+    },
+    {
+      "path": "tests/u4/server/stores.test.ts"
+    },
+    {
+      "path": "tests/u4/server/validation.test.ts"
+    },
+    {
+      "path": "tests/u4/support/explain.ts"
+    },
+    {
+      "path": "tests/u4/support/harness.ts"
+    },
+    {
+      "path": "tests/u4/support/queryCounter.ts"
+    },
+    {
+      "path": "tests/u4/support/testGuard.ts"
+    },
+    {
+      "path": "tests/u4/timing/performance.test.ts"
+    },
+    {
+      "path": "tests/u4/web/plans.test.tsx"
+    },
+    {
+      "path": "tests/u4/web/support.tsx"
+    },
+    {
+      "path": "src/server/db/schema.ts"
+    },
+    {
+      "path": "src/server/db/decimalCodec.ts"
+    },
+    {
+      "path": "src/server/logger.ts"
+    },
+    {
+      "path": "src/server/app.ts"
+    },
+    {
+      "path": "src/server/main.ts"
+    },
+    {
+      "path": "src/web/App.tsx"
+    },
+    {
+      "path": "tests/u1/server/database.test.ts"
+    },
+    {
+      "path": "tests/u1/web/authFlow.test.tsx"
+    },
+    {
+      "path": "eslint.config.js"
+    },
+    {
+      "path": "vitest.config.ts"
+    },
+    {
+      "path": "tsconfig.server.json"
+    },
+    {
+      "path": "tsconfig.web.json"
+    },
+    {
+      "path": "src/server/master/index.ts"
+    }
+  ]
+}

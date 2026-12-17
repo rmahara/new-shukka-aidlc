@@ -1,0 +1,530 @@
+{
+  "stage": "code-generation",
+  "unit": "u6-dynamic-load",
+  "upstream_ids": [
+    "AC5.1.1",
+    "AC5.1.2",
+    "AC5.1.3",
+    "AC5.1.4",
+    "AC5.1.5",
+    "AC5.2.1",
+    "AC5.2.2",
+    "AC5.2.3",
+    "AC5.2.4",
+    "NFR9.14",
+    "NFR9.15",
+    "NFR9.10",
+    "NFR9.12",
+    "NFR9.16",
+    "NFR9.17",
+    "NFR9.18",
+    "NFR9.19",
+    "NFR3.9",
+    "NFR4.6",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.5",
+    "NFR8.1",
+    "NFR8.20",
+    "NFR8.24",
+    "NFR8.31",
+    "NFR8.35",
+    "NFR8.40",
+    "NFR8.43",
+    "NFR8.48",
+    "NFR8.51",
+    "NFR8.52",
+    "NFR1.11",
+    "NFR8.13",
+    "NFR8.44",
+    "NFR8.53",
+    "NFR8.54",
+    "NFR8.8",
+    "NFR8.19",
+    "NFR8.28",
+    "NFR8.29",
+    "NFR8.55",
+    "NFR8.56",
+    "NFR7.34",
+    "NFR2.11",
+    "NFR2.12",
+    "NFR2.8",
+    "NFR2.13",
+    "NFR2.14",
+    "NFR7.2",
+    "NFR7.35",
+    "NFR7.36",
+    "NFR7.37",
+    "NFR7.38",
+    "NFR7.5",
+    "NFR7.30",
+    "NFR7.39",
+    "NFR7.24",
+    "NFR7.31",
+    "NFR7.40",
+    "NFR7.8",
+    "NFR7.41",
+    "NFR7.9",
+    "NFR6.7",
+    "BR50.1",
+    "BR50.2",
+    "BR52.2",
+    "BR52.4",
+    "BR50.3",
+    "BR51.4",
+    "BR51.1",
+    "BR52.5",
+    "BR51.2",
+    "BR51.3",
+    "BR52.1",
+    "BR52.3",
+    "BR53.1",
+    "BR53.2",
+    "BR53.3",
+    "BR54.1",
+    "BR54.2",
+    "BR54.3",
+    "BR54.4",
+    "BR55.1",
+    "NFR5.6",
+    "NFR8.57",
+    "NFR8.58"
+  ],
+  "coverage": [
+    {
+      "id": "AC5.1.1",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "AC5.1.2",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "AC5.1.3",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "AC5.1.4",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "AC5.1.5",
+      "status": "OK",
+      "target": "tests/u6/server/concurrency.test.ts"
+    },
+    {
+      "id": "AC5.2.1",
+      "status": "OK",
+      "target": "tests/u6/server/reference.test.ts"
+    },
+    {
+      "id": "AC5.2.2",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "AC5.2.3",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "AC5.2.4",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "NFR9.14",
+      "status": "OK",
+      "target": "tests/u6/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.15",
+      "status": "OK",
+      "target": "tests/u6/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.10",
+      "status": "OK",
+      "target": "tests/u6/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.12",
+      "status": "OK",
+      "target": "tests/u6/server/stores.test.ts"
+    },
+    {
+      "id": "NFR9.16",
+      "status": "OK",
+      "target": "tests/u6/server/reference.test.ts"
+    },
+    {
+      "id": "NFR9.17",
+      "status": "OK",
+      "target": "tests/u6/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.18",
+      "status": "OK",
+      "target": "tests/u6/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.19",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "NFR3.9",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "NFR4.6",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "NFR4.5",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "NFR8.1",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.20",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.24",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.31",
+      "status": "OK",
+      "target": "tests/u6/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.35",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.40",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.43",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.48",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.51",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.52",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR1.11",
+      "status": "OK",
+      "target": "tests/u6/server/schema.test.ts"
+    },
+    {
+      "id": "NFR8.13",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.44",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.53",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "NFR8.54",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.8",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.19",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.28",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.29",
+      "status": "OK",
+      "target": "tests/u6/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.55",
+      "status": "OK",
+      "target": "tests/u6/server/logging.test.ts"
+    },
+    {
+      "id": "NFR8.56",
+      "status": "OK",
+      "target": "tests/u6/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.34",
+      "status": "OK",
+      "target": "tests/u6/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR2.11",
+      "status": "OK",
+      "target": "tests/u6/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR2.12",
+      "status": "OK",
+      "target": "tests/u6/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR2.8",
+      "status": "OK",
+      "target": "tests/u6/server/stores.test.ts"
+    },
+    {
+      "id": "NFR2.13",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "NFR2.14",
+      "status": "OK",
+      "target": "tests/u6/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR7.2",
+      "status": "OK",
+      "target": "tests/u6/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR7.35",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "NFR7.36",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "NFR7.37",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "NFR7.38",
+      "status": "OK",
+      "target": "tests/u6/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.5",
+      "status": "OK",
+      "target": "tests/u6/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.30",
+      "status": "OK",
+      "target": "tests/u6/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.39",
+      "status": "OK",
+      "target": "tests/u6/server/startup.test.ts"
+    },
+    {
+      "id": "NFR7.24",
+      "status": "OK",
+      "target": "tests/u6/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.31",
+      "status": "OK",
+      "target": "tests/u6/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.40",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "NFR7.8",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.41",
+      "status": "N/A",
+      "target": "README の手順（u3 で書いた 1 行。アプリを止めてファイルごとコピーする）が u6 の表にもそのまま当てはまる。検証するテストはなく、README は変更していない（code-summary.md の「実行していないテスト・未確認のこと」を参照）"
+    },
+    {
+      "id": "NFR7.9",
+      "status": "OK",
+      "target": "tests/u6/server/schema.test.ts"
+    },
+    {
+      "id": "NFR6.7",
+      "status": "N/A",
+      "target": "行カバレッジの下限は、設定（`vitest.config.ts`）と `npm run check` の実行で確かめる。単一のテストファイルでは検証されない（結果は code-summary.md のテストの節）"
+    },
+    {
+      "id": "BR50.1",
+      "status": "OK",
+      "target": "tests/u6/server/api.test.ts"
+    },
+    {
+      "id": "BR50.2",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "BR52.2",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "BR52.4",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "BR50.3",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "BR51.4",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "BR51.1",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "BR52.5",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "BR51.2",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "BR51.3",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "BR52.1",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "BR52.3",
+      "status": "OK",
+      "target": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "id": "BR53.1",
+      "status": "OK",
+      "target": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "id": "BR53.2",
+      "status": "OK",
+      "target": "tests/u6/server/guard.test.ts"
+    },
+    {
+      "id": "BR53.3",
+      "status": "OK",
+      "target": "tests/u6/server/guard.test.ts"
+    },
+    {
+      "id": "BR54.1",
+      "status": "OK",
+      "target": "tests/u6/server/reference.test.ts"
+    },
+    {
+      "id": "BR54.2",
+      "status": "OK",
+      "target": "tests/u6/server/reference.test.ts"
+    },
+    {
+      "id": "BR54.3",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "BR54.4",
+      "status": "OK",
+      "target": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "id": "BR55.1",
+      "status": "OK",
+      "target": "tests/u6/server/reference.test.ts"
+    },
+    {
+      "id": "NFR5.6",
+      "status": "OK",
+      "target": "tests/u6/server/logging.test.ts"
+    },
+    {
+      "id": "NFR8.57",
+      "status": "OK",
+      "target": "tests/u6/server/logging.test.ts"
+    },
+    {
+      "id": "NFR8.58",
+      "status": "OK",
+      "target": "tests/u6/server/startup.test.ts"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "stage": "domain-design",
+  "upstream_ids": ["US1.1","US1.2","US2.1","US2.2","US2.3","US2.4","US3.1","US8.1","US3.2","US4.1","US4.2","US6.2","US5.1","US5.2","US6.1","US8.2","US7.1","US7.2"],
+  "coverage": [
+    { "id": "US1.1", "status": "OK", "target": "Identity" },
+    { "id": "US1.2", "status": "OK", "target": "Identity" },
+    { "id": "US2.1", "status": "OK", "target": "Contract" },
+    { "id": "US2.2", "status": "OK", "target": "Mix" },
+    { "id": "US2.3", "status": "OK", "target": "Bin" },
+    { "id": "US2.4", "status": "OK", "target": "CompanySetting" },
+    { "id": "US3.1", "status": "OK", "target": "ShippingPlanEntry" },
+    { "id": "US3.2", "status": "OK", "target": "ShippingPlan" },
+    { "id": "US4.1", "status": "OK", "target": "Slip" },
+    { "id": "US4.2", "status": "OK", "target": "ShippingRecord" },
+    { "id": "US5.1", "status": "OK", "target": "Batch" },
+    { "id": "US5.2", "status": "OK", "target": "DynamicLoad" },
+    { "id": "US6.1", "status": "OK", "target": "ReportCalculation" },
+    { "id": "US6.2", "status": "OK", "target": "Reporting" },
+    { "id": "US7.1", "status": "OK", "target": "WebInterface" },
+    { "id": "US7.2", "status": "OK", "target": "WebInterface" },
+    { "id": "US8.1", "status": "Deferred", "target": "construction（開発用の道具。ADR-006）" },
+    { "id": "US8.2", "status": "Deferred", "target": "construction（開発用の道具。ADR-006）" }
+  ]
+}

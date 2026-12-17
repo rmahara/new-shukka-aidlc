@@ -1,0 +1,326 @@
+{
+  "stage": "nfr-design",
+  "unit": "u5-shipping-record",
+  "upstream_ids": [
+    "NFR9.10",
+    "NFR9.6",
+    "NFR9.11",
+    "NFR9.12",
+    "NFR9.8",
+    "NFR9.13",
+    "NFR3.8",
+    "NFR4.5",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.4",
+    "NFR8.1",
+    "NFR8.20",
+    "NFR8.24",
+    "NFR8.31",
+    "NFR8.35",
+    "NFR8.40",
+    "NFR8.43",
+    "NFR8.44",
+    "NFR8.13",
+    "NFR8.36",
+    "NFR8.45",
+    "NFR8.46",
+    "NFR8.8",
+    "NFR8.19",
+    "NFR8.28",
+    "NFR8.29",
+    "NFR8.47",
+    "NFR8.48",
+    "NFR7.27",
+    "NFR2.7",
+    "NFR2.8",
+    "NFR2.4",
+    "NFR2.9",
+    "NFR2.10",
+    "NFR7.2",
+    "NFR7.28",
+    "NFR7.29",
+    "NFR7.22",
+    "NFR1.10",
+    "NFR7.30",
+    "NFR7.5",
+    "NFR7.23",
+    "NFR7.31",
+    "NFR7.24",
+    "NFR7.32",
+    "NFR7.8",
+    "NFR7.33",
+    "NFR7.9",
+    "NFR6.6",
+    "NFR8.49",
+    "NFR5.5",
+    "NFR8.50"
+  ],
+  "coverage": [
+    {
+      "id": "NFR9.10",
+      "status": "OK",
+      "target": "performance-design §1"
+    },
+    {
+      "id": "NFR9.6",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR9.11",
+      "status": "OK",
+      "target": "performance-design §2"
+    },
+    {
+      "id": "NFR9.12",
+      "status": "OK",
+      "target": "performance-design §3"
+    },
+    {
+      "id": "NFR9.8",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR9.13",
+      "status": "OK",
+      "target": "performance-design §4"
+    },
+    {
+      "id": "NFR3.8",
+      "status": "OK",
+      "target": "performance-design §5"
+    },
+    {
+      "id": "NFR4.5",
+      "status": "OK",
+      "target": "performance-design §5"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.1",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.20",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.24",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.31",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.35",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.40",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.43",
+      "status": "OK",
+      "target": "security-design §1"
+    },
+    {
+      "id": "NFR8.44",
+      "status": "OK",
+      "target": "security-design §2"
+    },
+    {
+      "id": "NFR8.13",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.36",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.45",
+      "status": "OK",
+      "target": "security-design §3"
+    },
+    {
+      "id": "NFR8.46",
+      "status": "OK",
+      "target": "security-design §3"
+    },
+    {
+      "id": "NFR8.8",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.19",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.28",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.29",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR8.47",
+      "status": "OK",
+      "target": "security-design §4"
+    },
+    {
+      "id": "NFR8.48",
+      "status": "OK",
+      "target": "security-design §5"
+    },
+    {
+      "id": "NFR7.27",
+      "status": "OK",
+      "target": "scalability-design §1"
+    },
+    {
+      "id": "NFR2.7",
+      "status": "OK",
+      "target": "scalability-design §2"
+    },
+    {
+      "id": "NFR2.8",
+      "status": "OK",
+      "target": "scalability-design §3"
+    },
+    {
+      "id": "NFR2.4",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR2.9",
+      "status": "OK",
+      "target": "scalability-design §4"
+    },
+    {
+      "id": "NFR2.10",
+      "status": "OK",
+      "target": "scalability-design §2"
+    },
+    {
+      "id": "NFR7.2",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR7.28",
+      "status": "OK",
+      "target": "reliability-design §1"
+    },
+    {
+      "id": "NFR7.29",
+      "status": "OK",
+      "target": "reliability-design §1"
+    },
+    {
+      "id": "NFR7.22",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR1.10",
+      "status": "OK",
+      "target": "reliability-design §2"
+    },
+    {
+      "id": "NFR7.30",
+      "status": "OK",
+      "target": "reliability-design §3"
+    },
+    {
+      "id": "NFR7.5",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR7.23",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR7.31",
+      "status": "OK",
+      "target": "reliability-design §4"
+    },
+    {
+      "id": "NFR7.24",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR7.32",
+      "status": "OK",
+      "target": "reliability-design §1・§5"
+    },
+    {
+      "id": "NFR7.8",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR7.33",
+      "status": "OK",
+      "target": "reliability-design §3"
+    },
+    {
+      "id": "NFR7.9",
+      "status": "N/A",
+      "target": "u1・u2・u3・u4 の要件（このユニットの外）。u5 は、その設計をそのまま使う（security-design・reliability-design・performance-design の参照を参照）"
+    },
+    {
+      "id": "NFR6.6",
+      "status": "OK",
+      "target": "reliability-design §6"
+    },
+    {
+      "id": "NFR8.49",
+      "status": "OK",
+      "target": "observability-design §1"
+    },
+    {
+      "id": "NFR5.5",
+      "status": "OK",
+      "target": "observability-design §2"
+    },
+    {
+      "id": "NFR8.50",
+      "status": "OK",
+      "target": "observability-design §3"
+    }
+  ]
+}

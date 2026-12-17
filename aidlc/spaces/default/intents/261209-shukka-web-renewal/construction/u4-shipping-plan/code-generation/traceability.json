@@ -1,0 +1,428 @@
+{
+  "stage": "code-generation",
+  "unit": "u4-shipping-plan",
+  "upstream_ids": [
+    "AC3.1.1",
+    "AC3.1.2",
+    "AC3.1.3",
+    "AC3.1.4",
+    "AC3.1.5",
+    "AC3.1.6",
+    "AC3.2.1",
+    "AC3.2.2",
+    "AC3.2.3",
+    "AC3.2.4",
+    "AC3.2.5",
+    "NFR9.6",
+    "NFR9.7",
+    "NFR9.8",
+    "NFR9.9",
+    "NFR3.7",
+    "NFR4.4",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR8.1",
+    "NFR8.20",
+    "NFR8.24",
+    "NFR8.31",
+    "NFR8.35",
+    "NFR8.36",
+    "NFR8.13",
+    "NFR8.26",
+    "NFR8.37",
+    "NFR8.38",
+    "NFR8.8",
+    "NFR8.19",
+    "NFR8.28",
+    "NFR8.29",
+    "NFR8.39",
+    "NFR8.40",
+    "NFR7.20",
+    "NFR2.4",
+    "NFR2.5",
+    "NFR2.6",
+    "NFR7.2",
+    "NFR7.21",
+    "NFR7.22",
+    "NFR7.14",
+    "NFR1.9",
+    "NFR7.23",
+    "NFR7.5",
+    "NFR7.15",
+    "NFR7.24",
+    "NFR7.16",
+    "NFR7.25",
+    "NFR7.8",
+    "NFR7.26",
+    "NFR7.9",
+    "NFR6.5",
+    "BR30.1",
+    "BR30.2",
+    "BR33.1",
+    "BR30.3",
+    "BR31.3",
+    "BR31.1",
+    "BR32.1",
+    "BR31.2",
+    "BR33.2",
+    "BR34.1",
+    "BR34.3",
+    "BR34.2",
+    "BR35.1",
+    "BR35.2",
+    "BR36.1",
+    "BR36.2"
+  ],
+  "coverage": [
+    {
+      "id": "AC3.1.1",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "AC3.1.2",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "AC3.1.3",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "AC3.1.4",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "AC3.1.5",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "AC3.1.6",
+      "status": "OK",
+      "target": "tests/u4/server/reference.test.ts"
+    },
+    {
+      "id": "AC3.2.1",
+      "status": "OK",
+      "target": "tests/u4/server/reference.test.ts"
+    },
+    {
+      "id": "AC3.2.2",
+      "status": "OK",
+      "target": "tests/u4/server/reference.test.ts"
+    },
+    {
+      "id": "AC3.2.3",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "AC3.2.4",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "AC3.2.5",
+      "status": "OK",
+      "target": "tests/u4/server/reference.test.ts"
+    },
+    {
+      "id": "NFR9.6",
+      "status": "OK",
+      "target": "tests/u4/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.7",
+      "status": "OK",
+      "target": "tests/u4/server/stores.test.ts"
+    },
+    {
+      "id": "NFR9.8",
+      "status": "OK",
+      "target": "tests/u4/server/stores.test.ts"
+    },
+    {
+      "id": "NFR9.9",
+      "status": "OK",
+      "target": "tests/u4/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR3.7",
+      "status": "OK",
+      "target": "tests/u4/web/plans.test.tsx"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "OK",
+      "target": "tests/u4/web/plans.test.tsx"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "tests/u4/web/plans.test.tsx"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "tests/u4/web/plans.test.tsx"
+    },
+    {
+      "id": "NFR8.1",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.20",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.24",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.31",
+      "status": "OK",
+      "target": "tests/u4/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.35",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.36",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.13",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.26",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.37",
+      "status": "OK",
+      "target": "tests/u4/server/stores.test.ts"
+    },
+    {
+      "id": "NFR8.38",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.8",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.19",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.28",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.29",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.39",
+      "status": "OK",
+      "target": "tests/u4/server/logging.test.ts"
+    },
+    {
+      "id": "NFR8.40",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.20",
+      "status": "OK",
+      "target": "tests/u4/server/stores.test.ts"
+    },
+    {
+      "id": "NFR2.4",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR2.5",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "NFR2.6",
+      "status": "OK",
+      "target": "tests/u4/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR7.2",
+      "status": "OK",
+      "target": "tests/u4/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR7.21",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "NFR7.22",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "NFR7.14",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "NFR1.9",
+      "status": "OK",
+      "target": "tests/u4/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.23",
+      "status": "OK",
+      "target": "tests/u4/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.5",
+      "status": "OK",
+      "target": "tests/u4/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.15",
+      "status": "OK",
+      "target": "tests/u4/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.24",
+      "status": "OK",
+      "target": "tests/u4/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.16",
+      "status": "OK",
+      "target": "tests/u4/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.25",
+      "status": "OK",
+      "target": "tests/u4/server/logging.test.ts"
+    },
+    {
+      "id": "NFR7.8",
+      "status": "OK",
+      "target": "tests/u4/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.26",
+      "status": "OK",
+      "target": "README.md"
+    },
+    {
+      "id": "NFR7.9",
+      "status": "OK",
+      "target": "tests/u4/server/schema.test.ts"
+    },
+    {
+      "id": "NFR6.5",
+      "status": "OK",
+      "target": "vitest.config.ts"
+    },
+    {
+      "id": "BR30.1",
+      "status": "OK",
+      "target": "tests/u4/server/api.test.ts"
+    },
+    {
+      "id": "BR30.2",
+      "status": "OK",
+      "target": "tests/u4/server/validation.test.ts"
+    },
+    {
+      "id": "BR33.1",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR30.3",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR31.3",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR31.1",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR32.1",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR31.2",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR33.2",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR34.1",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    },
+    {
+      "id": "BR34.3",
+      "status": "OK",
+      "target": "tests/u4/server/guard.test.ts"
+    },
+    {
+      "id": "BR34.2",
+      "status": "OK",
+      "target": "tests/u4/server/guard.test.ts"
+    },
+    {
+      "id": "BR35.1",
+      "status": "OK",
+      "target": "tests/u4/server/reference.test.ts"
+    },
+    {
+      "id": "BR35.2",
+      "status": "OK",
+      "target": "tests/u4/web/plans.test.tsx"
+    },
+    {
+      "id": "BR36.1",
+      "status": "OK",
+      "target": "tests/u4/server/reference.test.ts"
+    },
+    {
+      "id": "BR36.2",
+      "status": "OK",
+      "target": "tests/u4/server/planService.test.ts"
+    }
+  ]
+}

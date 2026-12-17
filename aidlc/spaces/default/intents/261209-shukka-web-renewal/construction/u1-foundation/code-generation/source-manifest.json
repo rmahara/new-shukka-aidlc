@@ -1,0 +1,22 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-foundation",
+  "version": 1,
+  "writes": [
+    { "path": ".gitignore" },
+    { "path": ".env.example" },
+    { "path": ".prettierignore" },
+    { "path": ".prettierrc" },
+    { "path": "README.md" },
+    { "path": "eslint.config.js" },
+    { "path": "package.json" },
+    { "path": "package-lock.json" },
+    { "path": "tsconfig.json" },
+    { "path": "tsconfig.server.json" },
+    { "path": "tsconfig.web.json" },
+    { "path": "vite.config.ts" },
+    { "path": "vitest.config.ts" },
+    { "path": "src/" },
+    { "path": "tests/" }
+  ]
+}

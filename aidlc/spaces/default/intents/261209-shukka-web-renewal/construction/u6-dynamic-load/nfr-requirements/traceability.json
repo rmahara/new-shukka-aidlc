@@ -1,0 +1,62 @@
+{
+  "stage": "nfr-requirements",
+  "unit": "u6-dynamic-load",
+  "upstream_ids": [
+    "NFR1",
+    "NFR2",
+    "NFR3",
+    "NFR4",
+    "NFR5",
+    "NFR6",
+    "NFR7",
+    "NFR8",
+    "NFR9"
+  ],
+  "coverage": [
+    {
+      "id": "NFR1",
+      "status": "OK",
+      "target": "NFR1.11"
+    },
+    {
+      "id": "NFR2",
+      "status": "OK",
+      "target": "NFR2.11, NFR2.12, NFR2.13, NFR2.14"
+    },
+    {
+      "id": "NFR3",
+      "status": "OK",
+      "target": "NFR3.9"
+    },
+    {
+      "id": "NFR4",
+      "status": "OK",
+      "target": "NFR4.6"
+    },
+    {
+      "id": "NFR5",
+      "status": "OK",
+      "target": "NFR5.6"
+    },
+    {
+      "id": "NFR6",
+      "status": "OK",
+      "target": "NFR6.7"
+    },
+    {
+      "id": "NFR7",
+      "status": "OK",
+      "target": "NFR7.34, NFR7.35, NFR7.36, NFR7.37, NFR7.38, NFR7.39, NFR7.40, NFR7.41"
+    },
+    {
+      "id": "NFR8",
+      "status": "OK",
+      "target": "NFR8.51, NFR8.52, NFR8.53, NFR8.54, NFR8.55, NFR8.56, NFR8.57, NFR8.58"
+    },
+    {
+      "id": "NFR9",
+      "status": "OK",
+      "target": "NFR9.14, NFR9.15, NFR9.16, NFR9.17, NFR9.18, NFR9.19"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "stage": "code-generation",
+  "unit": "u8-dev-tools",
+  "version": 1,
+  "writes": [
+    {
+      "path": "tests/u8/guards/args.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/entry.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/errors.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/freePort.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/lintRules.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/output.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/paths.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/structure.test.ts"
+    },
+    {
+      "path": "tests/u8/guards/workspace.test.ts"
+    },
+    {
+      "path": "tests/u8/import/constraints.test.ts"
+    },
+    {
+      "path": "tests/u8/import/counts.test.ts"
+    },
+    {
+      "path": "tests/u8/import/importAtomic.test.ts"
+    },
+    {
+      "path": "tests/u8/import/importFailure.test.ts"
+    },
+    {
+      "path": "tests/u8/import/importFlow.test.ts"
+    },
+    {
+      "path": "tests/u8/import/importGuards.test.ts"
+    },
+    {
+      "path": "tests/u8/import/importRerun.test.ts"
+    },
+    {
+      "path": "tests/u8/import/mapping.test.ts"
+    },
+    {
+      "path": "tests/u8/import/sqliteError.test.ts"
+    },
+    {
+      "path": "tests/u8/import/validate.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/compare.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/diffReport.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/notation.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/pagesRoute.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/partial.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/ranges.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/reconcileCompleteness.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/reconcileFlow.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/reconcileSafety.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/truthCheck.test.ts"
+    },
+    {
+      "path": "tests/u8/reconcile/truthLoad.test.ts"
+    },
+    {
+      "path": "tests/u8/support/fixture.ts"
+    },
+    {
+      "path": "tests/u8/support/handTruth.ts"
+    },
+    {
+      "path": "tests/u8/support/legacyDb.ts"
+    },
+    {
+      "path": "tests/u8/support/runTool.ts"
+    },
+    {
+      "path": "tests/u8/support/tmpRepo.ts"
+    },
+    {
+      "path": "tests/u8/timing/performance.test.ts"
+    },
+    {
+      "path": "tools/common/args.ts"
+    },
+    {
+      "path": "tools/common/errors.ts"
+    },
+    {
+      "path": "tools/common/exitCodes.ts"
+    },
+    {
+      "path": "tools/common/freePort.ts"
+    },
+    {
+      "path": "tools/common/gitIgnore.ts"
+    },
+    {
+      "path": "tools/common/output.ts"
+    },
+    {
+      "path": "tools/common/paths.ts"
+    },
+    {
+      "path": "tools/common/summary.ts"
+    },
+    {
+      "path": "tools/common/workspace.ts"
+    },
+    {
+      "path": "tools/import-legacy/constraints.ts"
+    },
+    {
+      "path": "tools/import-legacy/counts.ts"
+    },
+    {
+      "path": "tools/import-legacy/legacyCopy.ts"
+    },
+    {
+      "path": "tools/import-legacy/legacyReader.ts"
+    },
+    {
+      "path": "tools/import-legacy/legacySchema.ts"
+    },
+    {
+      "path": "tools/import-legacy/main.ts"
+    },
+    {
+      "path": "tools/import-legacy/mapping.ts"
+    },
+    {
+      "path": "tools/import-legacy/postCheck.ts"
+    },
+    {
+      "path": "tools/import-legacy/rowMapper.ts"
+    },
+    {
+      "path": "tools/import-legacy/run.ts"
+    },
+    {
+      "path": "tools/import-legacy/settings.ts"
+    },
+    {
+      "path": "tools/import-legacy/sqliteError.ts"
+    },
+    {
+      "path": "tools/import-legacy/validate.ts"
+    },
+    {
+      "path": "tools/import-legacy/writer.ts"
+    },
+    {
+      "path": "tools/reconcile/compare.ts"
+    },
+    {
+      "path": "tools/reconcile/diffReport.ts"
+    },
+    {
+      "path": "tools/reconcile/httpRoute.ts"
+    },
+    {
+      "path": "tools/reconcile/inProcess.ts"
+    },
+    {
+      "path": "tools/reconcile/main.ts"
+    },
+    {
+      "path": "tools/reconcile/notation.ts"
+    },
+    {
+      "path": "tools/reconcile/pages.ts"
+    },
+    {
+      "path": "tools/reconcile/ranges.ts"
+    },
+    {
+      "path": "tools/reconcile/reportResult.ts"
+    },
+    {
+      "path": "tools/reconcile/run.ts"
+    },
+    {
+      "path": "tools/reconcile/targetCopy.ts"
+    },
+    {
+      "path": "tools/reconcile/truthCheck.ts"
+    },
+    {
+      "path": "tools/reconcile/truthLoad.ts"
+    },
+    {
+      "path": "tools/reconcile/truthSchema.ts"
+    },
+    {
+      "path": ".gitignore"
+    },
+    {
+      "path": ".prettierignore"
+    },
+    {
+      "path": "package.json"
+    },
+    {
+      "path": "tsconfig.server.json"
+    },
+    {
+      "path": "eslint.config.js"
+    },
+    {
+      "path": "vitest.config.ts"
+    },
+    {
+      "path": "README.md"
+    },
+    {
+      "path": "tests/u1/web/setup.ts"
+    }
+  ]
+}

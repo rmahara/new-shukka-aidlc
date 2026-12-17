@@ -64,6 +64,8 @@
 <!-- Format: - ALWAYS [behavior] (affirmed [date]) -->
 <!-- Example: - ALWAYS use Result<T,E> for fallible operations in service layer (affirmed 2026-05-17) -->
 
+- ALWAYS 記録（コミット）する前に、サンプルデータに実データ（実在の取引先名や単価）が混ざっていないかを確認する。 (affirmed 2026-12-09)
+
 ## Corrections
 
 <!-- Project-specific corrections from human feedback. -->

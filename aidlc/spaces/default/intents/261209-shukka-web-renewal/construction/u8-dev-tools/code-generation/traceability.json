@@ -1,0 +1,320 @@
+{
+  "stage": "code-generation",
+  "unit": "u8-dev-tools",
+  "upstream_ids": [
+    "AC8.1.1",
+    "AC8.1.2",
+    "AC8.1.3",
+    "AC8.1.4",
+    "AC8.2.1",
+    "AC8.2.2",
+    "AC8.2.3",
+    "NFR8.66",
+    "NFR7.49",
+    "NFR9.26",
+    "NFR2.16",
+    "NFR1.13",
+    "NFR6.8",
+    "NFR5.7",
+    "NFR8.67",
+    "NFR8.68",
+    "NFR8.69",
+    "NFR8.71",
+    "NFR8.70",
+    "NFR8.72",
+    "NFR7.53",
+    "NFR8.73",
+    "NFR8.74",
+    "NFR8.75",
+    "NFR8.76",
+    "NFR8.77",
+    "NFR1.14",
+    "NFR1.15",
+    "NFR1.16",
+    "NFR2.17",
+    "NFR2.18",
+    "NFR2.19",
+    "NFR2.21",
+    "NFR2.20",
+    "NFR7.57",
+    "NFR7.50",
+    "NFR7.51",
+    "NFR7.52",
+    "NFR7.54",
+    "NFR7.55",
+    "NFR3.12",
+    "NFR7.56",
+    "NFR7.58",
+    "NFR9.27",
+    "NFR9.28",
+    "NFR9.29",
+    "NFR9.20",
+    "NFR9.23",
+    "NFR4.8",
+    "NFR6.9",
+    "NFR6.10",
+    "NFR9.21"
+  ],
+  "coverage": [
+    {
+      "id": "AC8.1.1",
+      "status": "OK",
+      "target": "tests/u8/import/importFlow.test.ts"
+    },
+    {
+      "id": "AC8.1.2",
+      "status": "OK",
+      "target": "tests/u8/import/mapping.test.ts"
+    },
+    {
+      "id": "AC8.1.3",
+      "status": "OK",
+      "target": "tests/u8/import/mapping.test.ts"
+    },
+    {
+      "id": "AC8.1.4",
+      "status": "N/A",
+      "target": "自動のテストでは確かめられない（人の確認）。記録の前の実データの確認（project.md の Mandated）を、unit-test-instructions.md の手順で行う。自動の部分（DB が Git に追跡されない・local-data/ が無視される）は guards/structure.test.ts が見る"
+    },
+    {
+      "id": "AC8.2.1",
+      "status": "N/A",
+      "target": "正解データを作る作業は、利用者が旧アプリを動かして手で控える作業（Build and Test の手の確認）。読み込みと検算の部品は reconcile/truthLoad.test.ts・truthCheck.test.ts が見るが、「正解データができる」こと自体は自動では確かめられない"
+    },
+    {
+      "id": "AC8.2.2",
+      "status": "OK",
+      "target": "tests/u8/reconcile/reconcileCompleteness.test.ts"
+    },
+    {
+      "id": "AC8.2.3",
+      "status": "OK",
+      "target": "tests/u8/reconcile/diffReport.test.ts"
+    },
+    {
+      "id": "NFR8.66",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR7.49",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR9.26",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR2.16",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR1.13",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR6.8",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR5.7",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR8.67",
+      "status": "OK",
+      "target": "tests/u8/guards/args.test.ts"
+    },
+    {
+      "id": "NFR8.68",
+      "status": "OK",
+      "target": "tests/u8/reconcile/reconcileCompleteness.test.ts"
+    },
+    {
+      "id": "NFR8.69",
+      "status": "OK",
+      "target": "tests/u8/import/importGuards.test.ts"
+    },
+    {
+      "id": "NFR8.71",
+      "status": "OK",
+      "target": "tests/u8/guards/paths.test.ts"
+    },
+    {
+      "id": "NFR8.70",
+      "status": "OK",
+      "target": "tests/u8/import/importRerun.test.ts"
+    },
+    {
+      "id": "NFR8.72",
+      "status": "OK",
+      "target": "tests/u8/guards/output.test.ts"
+    },
+    {
+      "id": "NFR7.53",
+      "status": "OK",
+      "target": "tests/u8/reconcile/diffReport.test.ts"
+    },
+    {
+      "id": "NFR8.73",
+      "status": "OK",
+      "target": "tests/u8/guards/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.74",
+      "status": "OK",
+      "target": "tests/u8/guards/args.test.ts"
+    },
+    {
+      "id": "NFR8.75",
+      "status": "OK",
+      "target": "tests/u8/import/importGuards.test.ts"
+    },
+    {
+      "id": "NFR8.76",
+      "status": "OK",
+      "target": "tests/u8/reconcile/reconcileCompleteness.test.ts"
+    },
+    {
+      "id": "NFR8.77",
+      "status": "OK",
+      "target": "tests/u8/guards/output.test.ts"
+    },
+    {
+      "id": "NFR1.14",
+      "status": "OK",
+      "target": "tests/u8/import/mapping.test.ts"
+    },
+    {
+      "id": "NFR1.15",
+      "status": "OK",
+      "target": "tests/u8/import/mapping.test.ts"
+    },
+    {
+      "id": "NFR1.16",
+      "status": "OK",
+      "target": "tests/u8/import/mapping.test.ts"
+    },
+    {
+      "id": "NFR2.17",
+      "status": "OK",
+      "target": "tests/u8/import/validate.test.ts"
+    },
+    {
+      "id": "NFR2.18",
+      "status": "OK",
+      "target": "tests/u8/import/counts.test.ts"
+    },
+    {
+      "id": "NFR2.19",
+      "status": "OK",
+      "target": "tests/u8/import/importAtomic.test.ts"
+    },
+    {
+      "id": "NFR2.21",
+      "status": "OK",
+      "target": "tests/u8/import/importAtomic.test.ts"
+    },
+    {
+      "id": "NFR2.20",
+      "status": "OK",
+      "target": "tests/u8/import/importRerun.test.ts"
+    },
+    {
+      "id": "NFR7.57",
+      "status": "OK",
+      "target": "tests/u8/reconcile/truthCheck.test.ts"
+    },
+    {
+      "id": "NFR7.50",
+      "status": "OK",
+      "target": "tests/u8/guards/entry.test.ts"
+    },
+    {
+      "id": "NFR7.51",
+      "status": "OK",
+      "target": "tests/u8/reconcile/reconcileCompleteness.test.ts"
+    },
+    {
+      "id": "NFR7.52",
+      "status": "OK",
+      "target": "tests/u8/reconcile/compare.test.ts"
+    },
+    {
+      "id": "NFR7.54",
+      "status": "OK",
+      "target": "tests/u8/reconcile/reconcileSafety.test.ts"
+    },
+    {
+      "id": "NFR7.55",
+      "status": "OK",
+      "target": "tests/u8/reconcile/pagesRoute.test.ts"
+    },
+    {
+      "id": "NFR3.12",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR7.56",
+      "status": "OK",
+      "target": "tests/u8/reconcile/reconcileSafety.test.ts"
+    },
+    {
+      "id": "NFR7.58",
+      "status": "OK",
+      "target": "tests/u8/reconcile/notation.test.ts"
+    },
+    {
+      "id": "NFR9.27",
+      "status": "OK",
+      "target": "tests/u8/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.28",
+      "status": "OK",
+      "target": "tests/u8/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.29",
+      "status": "OK",
+      "target": "tests/u8/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.20",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR9.23",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    },
+    {
+      "id": "NFR4.8",
+      "status": "OK",
+      "target": "tests/u8/guards/entry.test.ts"
+    },
+    {
+      "id": "NFR6.9",
+      "status": "N/A",
+      "target": "カバレッジの下限は vitest.config.ts の設定で、npm run check が確かめる（個別のテストファイルでは確かめない）"
+    },
+    {
+      "id": "NFR6.10",
+      "status": "N/A",
+      "target": "テストの種類の方針（取り込み・突き合わせ・守り・時間）の全体と、実サンプルの手元での実行（Build and Test）を指す。個別の 1 ファイルでは確かめられない"
+    },
+    {
+      "id": "NFR9.21",
+      "status": "N/A",
+      "target": "u7 の要件（このユニットの外）。u8 の文書に名前が出るだけで、u8 は u7 の実装をそのまま使う（u7 の code-summary.md で確かめている）"
+    }
+  ]
+}

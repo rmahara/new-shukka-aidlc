@@ -1,0 +1,16 @@
+{
+  "stage": "nfr-requirements",
+  "unit": "u2-calculation",
+  "upstream_ids": ["NFR1","NFR2","NFR3","NFR4","NFR5","NFR6","NFR7","NFR8","NFR9"],
+  "coverage": [
+    { "id": "NFR1", "status": "OK", "target": "NFR1.3, NFR1.4, NFR1.5, NFR1.6, T16, T17" },
+    { "id": "NFR2", "status": "N/A", "target": "状態を持たず保存もしない計算の部品で、同時操作の要件は発生しない（確認の記録として NFR2.1 を置く）" },
+    { "id": "NFR3", "status": "N/A", "target": "画面がない計算の部品（利用環境は u1・u3 以降の画面が受け持つ）" },
+    { "id": "NFR4", "status": "N/A", "target": "画面がない計算の部品（操作性は画面を持つユニットが受け持つ）" },
+    { "id": "NFR5", "status": "OK", "target": "NFR5.2" },
+    { "id": "NFR6", "status": "OK", "target": "NFR6.3" },
+    { "id": "NFR7", "status": "N/A", "target": "同じプログラムの中で動く部品で、起動・停止・記録を持たない（動かし方は u1 が受け持つ）" },
+    { "id": "NFR8", "status": "OK", "target": "NFR8.21, NFR8.22, NFR8.23" },
+    { "id": "NFR9", "status": "OK", "target": "NFR9.1" }
+  ]
+}

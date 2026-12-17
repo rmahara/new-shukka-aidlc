@@ -27,3 +27,14 @@ aidlc/diagnostics/
 .aidlc/base-source-listing.tsv
 .claude/settings.local.json
 # END AI-DLC:gitignore
+
+# Shukka web: build outputs, secrets, local data
+node_modules/
+dist/
+coverage/
+.env
+*.db
+*.sqlite
+data/
+local-data/
+*.log

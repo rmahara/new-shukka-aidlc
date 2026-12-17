@@ -1,0 +1,1289 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>legacy-shukka 刷新の記録: AI-DLC</title>
+    <style>
+      :root {
+        --bg: #fafaf7;
+        --fg: #1f2328;
+        --mute: #656d76;
+        --line: #d8dee4;
+        --acc: #2a6bb4;
+        --card: #fff;
+        --side: #f1f1ea;
+        --j: #1a7f37;
+        --h: #0969da;
+        --s: #9a6700;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #16181d;
+          --fg: #e6e8eb;
+          --mute: #9aa3ad;
+          --line: #30363d;
+          --acc: #6cb0f0;
+          --card: #1e2127;
+          --side: #1b1e24;
+          --j: #3fb950;
+          --h: #58a6ff;
+          --s: #d29922;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font:
+          15.5px/1.8 system-ui,
+          'Yu Gothic UI',
+          'Hiragino Sans',
+          sans-serif;
+      }
+      .wrap {
+        display: grid;
+        grid-template-columns: 250px minmax(0, 1fr);
+        min-height: 100vh;
+      }
+      aside {
+        background: var(--side);
+        border-right: 1px solid var(--line);
+        padding: 24px 16px;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow: auto;
+      }
+      aside h1 {
+        font-size: 15px;
+        margin: 0 0 4px;
+        line-height: 1.5;
+      }
+      aside .sub {
+        font-size: 12px;
+        color: var(--mute);
+        margin-bottom: 14px;
+      }
+      aside ol {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        font-size: 13.5px;
+      }
+      aside li a {
+        display: block;
+        padding: 4px 8px;
+        border-radius: 6px;
+        color: var(--fg);
+        text-decoration: none;
+      }
+      aside li a:hover {
+        background: rgba(128, 128, 128, 0.15);
+        color: var(--acc);
+      }
+      main {
+        padding: 32px 40px 80px;
+        max-width: 940px;
+      }
+      section {
+        padding-top: 26px;
+        margin-bottom: 8px;
+      }
+      h2 {
+        font-size: 22px;
+        border-left: 5px solid var(--acc);
+        padding-left: 12px;
+        margin: 0 0 14px;
+      }
+      h3 {
+        font-size: 16.5px;
+        margin: 22px 0 6px;
+      }
+      p {
+        margin: 8px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 10px 0;
+        font-size: 14px;
+        background: var(--card);
+      }
+      th,
+      td {
+        border: 1px solid var(--line);
+        padding: 7px 10px;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: rgba(128, 128, 128, 0.12);
+      }
+      td.n,
+      th.n {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 11.5px;
+        line-height: 1.5;
+        padding: 0 7px;
+        border-radius: 9px;
+        border: 1px solid currentColor;
+        white-space: nowrap;
+        font-weight: 600;
+      }
+      .tag.j {
+        color: var(--j);
+      }
+      .tag.h {
+        color: var(--h);
+      }
+      .tag.s {
+        color: var(--s);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+        gap: 10px;
+        margin: 14px 0;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px 14px;
+      }
+      .card .big {
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--acc);
+        line-height: 1.25;
+      }
+      .card .lbl {
+        color: var(--mute);
+        font-size: 12.5px;
+      }
+      .note {
+        border-left: 4px solid var(--s);
+        background: var(--card);
+        padding: 8px 14px;
+        margin: 12px 0;
+        font-size: 14px;
+      }
+      .flow {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        align-items: center;
+        margin: 10px 0;
+        font-size: 13.5px;
+      }
+      .flow span {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 3px 10px;
+      }
+      .flow i {
+        color: var(--mute);
+        font-style: normal;
+      }
+      code {
+        background: rgba(128, 128, 128, 0.15);
+        padding: 1px 5px;
+        border-radius: 4px;
+        font-size: 0.9em;
+      }
+      ul {
+        margin: 6px 0;
+        padding-left: 22px;
+      }
+      .sub {
+        color: var(--mute);
+        font-size: 12.5px;
+      }
+      footer {
+        color: var(--mute);
+        font-size: 12.5px;
+        margin-top: 40px;
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+      }
+      @media (max-width: 820px) {
+        .wrap {
+          display: block;
+        }
+        aside {
+          position: static;
+          height: auto;
+        }
+        main {
+          padding: 20px 16px 60px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <aside>
+        <h1>legacy-shukka 刷新の記録: AI-DLC</h1>
+        <div class="sub">AI-DLC v2.11.5(mvp スコープ)/ 2026-12-09〜12-17 / 時刻は JST</div>
+        <ol>
+          <li><a href="#c1">1. 概要</a></li>
+          <li><a href="#c2">2. 使ったツール</a></li>
+          <li><a href="#c3">3. 作業の流れ</a></li>
+          <li><a href="#c4">4. テスト結果</a></li>
+          <li><a href="#c5">5. 数字で見る</a></li>
+          <li><a href="#c6">6. 何が効率的だったか</a></li>
+          <li><a href="#c7">7. 途中で見つかった問題</a></li>
+          <li>
+            <a href="#c8">8. AI-DLC の優れているところ(今回効いた点)</a>
+          </li>
+          <li><a href="#c9">9. 限界と課題</a></li>
+          <li>
+            <a href="#c10">10. どんなプロジェクトに合うか／合いにくいか</a>
+          </li>
+          <li><a href="#c11">11. 次にやること</a></li>
+        </ol>
+        <div class="sub" style="margin-top: 16px">
+          札: <span class="tag j">実測</span>
+          自分でコマンドを実行して確かめた値 /
+          <span class="tag h">報告</span>
+          エージェントの報告・記録をそのまま書いた値(再確認なし) /
+          <span class="tag s">推定</span> 会話から数えた・見積もった値
+        </div>
+      </aside>
+      <main>
+        <section id="c1">
+          <h2>1. 概要</h2>
+          <p>
+            旧システム <code>legacy-shukka</code>(C# .NET 10 WinForms + SQLite
+            の生コン出荷管理)の出荷処理を、<b
+              >AI-DLC(AI-Driven Development Life Cycle、v2.11.5、Claude Code 上、mvp スコープ)</b
+            >の手順で、TypeScript + SQLite の Web
+            システムに作り直した。仕様は旧システムのソースと画面から起こしている。
+            成功の基準は「同じ入力から、旧システムと同じ納入書と単位量の数値が出ること」。
+          </p>
+          <h3>成果物と動かし方</h3>
+          <ul>
+            <li>
+              構成:
+              基盤(u1)・計算(u2)・マスタ(u3)・出荷計画(u4)・出荷実績(u5)・動的荷重(u6)・帳票(u7)・開発用ツール(u8)の
+              8 ユニット。サーバー(Fastify)と画面(React/Vite)、帳票は納入書と単位量計量印字記録の 2
+              種。
+            </li>
+            <li>
+              動かし方: <code>npm install</code> → <code>npm run build</code> →
+              <code>npm start</code>。Windows は <code>start.bat</code>。
+            </li>
+            <li>
+              確認: <code>npm run check</code>(型・ESLint・Prettier・ビルド・テスト+カバレッジ。約
+              4〜6 分)。
+            </li>
+            <li>
+              コミット・push
+              は<b>していない</b>(作業ツリーに未追跡のまま。コミットの前に、サンプルデータに実データが混ざっていないかを確認する決まり)。
+            </li>
+          </ul>
+          <div class="note">
+            <b>成功の基準は、まだ確認できていない。</b>
+            旧アプリを動かして数値を写し取る作業(FR9.3)が手つかずで、「旧システムと同じ数値」は、旧システムの出力との照合では確かめていない。確かめたのは、旧ソースから起こした規則どおりに計算・印字されることまで。
+          </div>
+          <h3>主な数字</h3>
+          <div class="grid">
+            <div class="card">
+              <div class="big">8 日(実働 約 16 時間)</div>
+              <div class="lbl">
+                12-09 11:55 〜 12-17 18:07 の暦上の経過 約 198 時間。間隔が 10
+                分以内の連続を作業中とみなした合算が 約 15.7 時間
+                <span class="tag s">推定</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="big">1,888</div>
+              <div class="lbl">
+                自動テスト通過(36 件は時間のテストで、カバレッジ計測中は外す。別に 50 件通過、失敗
+                0、119 ファイル)
+                <span class="tag j">実測</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="big">97.53%</div>
+              <div class="lbl">
+                行カバレッジ(6042/6195。下限は 80%)
+                <span class="tag j">実測</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="big">1 : 1.03</div>
+              <div class="lbl">
+                実装 22,565 行 : テスト 23,286 行(空行を除く)
+                <span class="tag j">実測</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="big">233 / 23</div>
+              <div class="lbl">
+                目標 257 件のうち、確かめられた(Met)/ 未確認(Unverified)。Not Met は 0
+                <span class="tag h">報告</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="big">54</div>
+              <div class="lbl">
+                設計・実装のレビュー記録(13 件が最初の判定で NOT-READY)
+                <span class="tag j">実測</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="big">81</div>
+              <div class="lbl">
+                サブエージェントの呼び出し(再開しての続きの依頼は含まない)
+                <span class="tag j">実測</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="big">16</div>
+              <div class="lbl">
+                人の発言(自由な文。うち合図だけ 4)
+                <span class="tag j">実測</span><span class="tag s">推定</span>
+              </div>
+            </div>
+          </div>
+          <p>
+            Build and Test の最終判定: <b>Not Met 0</b>、Unverified 23 件(実ブラウザ未実施
+            19、人の作業 4)を、人が「Accept failure」で受け入れて完了した(4 章、9 章)。
+          </p>
+        </section>
+
+        <section id="c2">
+          <h2>2. 使ったツール</h2>
+          <table>
+            <tr>
+              <th>項目</th>
+              <th>内容</th>
+              <th>札</th>
+            </tr>
+            <tr>
+              <td>主ツール</td>
+              <td>
+                AI-DLC v2.11.5(Claude Code 上のスキルと、手順を管理する専用の CLI)。スコープは
+                mvp(22 段階のうち 11 段階を省いた計画)
+              </td>
+              <td><span class="tag h">報告</span></td>
+            </tr>
+            <tr>
+              <td>進め方の設定</td>
+              <td>
+                Construction は「ユニットごと・直列・自律」。確認コマンドは
+                <code>npm run check</code>。ガード方針は off(mvp の既定)、計画の承認は on。1
+                人で作業
+              </td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>モデル</td>
+              <td>
+                進行役とサブエージェントの既定は Sonnet 5.5
+                (<code>claude-sonnet-5-5</code>)。調査・設計・実装で使い分けてはいない
+              </td>
+              <td><span class="tag h">報告</span></td>
+            </tr>
+            <tr>
+              <td>担当(エージェント)</td>
+              <td>
+                architecture-reviewer 51、developer 13、architect
+                7(同じ担当を再開して使い回した分は別)、product-lead 5、quality 2、pipeline-deploy
+                2、general-purpose 1
+              </td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>実装の技術</td>
+              <td>
+                TypeScript(strict)、Node 24、npm、Fastify、React +
+                Vite、Zod、better-sqlite3、decimal.js(小数は TEXT で持ち、Number に変換しない)、pino
+              </td>
+              <td><span class="tag h">報告</span></td>
+            </tr>
+            <tr>
+              <td>検証の道具</td>
+              <td>
+                Vitest(<code>server</code> / <code>timing</code> / <code>web</code> /
+                <code>tools</code> の 4 つのプロジェクト)、v8
+                カバレッジ、ESLint(Number・parseFloat・単項+を計算の領域で禁止)、Prettier、<code
+                  >npm audit</code
+                >、AI-DLC の自動チェック(追跡・上流のカバー・必須の節)
+              </td>
+              <td><span class="tag h">報告</span></td>
+            </tr>
+          </table>
+          <h3>使わなかった・できなかったこと</h3>
+          <ul>
+            <li>
+              実ブラウザでの確認(Playwright 等の道具は入れていない)。画面は Node と
+              jsdom(ブラウザの代わりのエミュレータ)でのみ確認。
+            </li>
+            <li>
+              旧アプリの実行による数値の照合。旧アプリを起動して数値を写す作業を、人が行うことになっていて未実施。
+            </li>
+            <li>
+              自動実行(CI)。チームの決まりで使わない方針のため、手元で
+              <code>npm run check</code> を通す関門として文書にした。
+            </li>
+            <li>
+              Reverse
+              Engineering(新規開発の扱いで省略)。旧ソースの調査は、設計の段階で人とエージェントが直接読んだ。
+            </li>
+          </ul>
+        </section>
+        <section id="c3">
+          <h2>3. 作業の流れ</h2>
+          <div class="flow">
+            <span>要求の取り込み</span><i>→</i><span>実現性</span><i>→</i><span>範囲</span><i>→</i
+            ><span>画面案</span><i>→</i><span>進め方の確認</span><i>→</i><span>要件</span><i>→</i
+            ><span>ストーリー</span><i>→</i><span>ドメイン</span><i>→</i><span>ユニット分割</span
+            ><i>→</i><span>契約</span><i>→</i><span>配分計画</span><i>→</i
+            ><span>ユニット ×8(設計 → 実装)</span><i>→</i><span>Build and Test</span><i>→</i
+            ><span>修正 ×2</span><i>→</i><span>CI Pipeline</span>
+          </div>
+          <h3>
+            最初の 1 日(12-09、構想〜計画。時刻は作業の記録
+            <span class="tag j">実測</span>)
+          </h3>
+          <table>
+            <tr>
+              <th>段階</th>
+              <th>完了時刻(JST)</th>
+            </tr>
+            <tr>
+              <td>初期設定 3 段階(作業場所・検出・状態)</td>
+              <td>13:24</td>
+            </tr>
+            <tr>
+              <td>intent-capture / feasibility / scope-definition</td>
+              <td>13:32 / 13:36 / 13:40</td>
+            </tr>
+            <tr>
+              <td>rough-mockups / practices-discovery(進め方の確認)</td>
+              <td>13:49 / 13:58</td>
+            </tr>
+            <tr>
+              <td>requirements-analysis / user-stories</td>
+              <td>14:17 / 14:35</td>
+            </tr>
+            <tr>
+              <td>refined-mockups / domain-design / units-generation</td>
+              <td>15:24 / 15:36 / 15:43</td>
+            </tr>
+            <tr>
+              <td>contract-design / delivery-planning</td>
+              <td>15:57 / 16:05</td>
+            </tr>
+          </table>
+          <p>
+            構想から計画までは、約 2 時間 40 分で一通り終えた。その後の Construction(8
+            ユニットの設計・実装)は、数日にわたって、ユニットごとに「設計 → 要件(NFR)→ 設計(NFR)→
+            計画 → 承認 → 実装 → レビュー → 確認 →
+            承認」で進めた。個々のユニットの完了時刻は、作業の記録にあるが、ここには集計していない。
+          </p>
+          <h3>Construction のユニット</h3>
+          <table>
+            <tr>
+              <th>ユニット</th>
+              <th>内容</th>
+              <th>規則の番号</th>
+            </tr>
+            <tr>
+              <td>u1 基盤</td>
+              <td>認証・ログ・DB・HTTP の土台、画面の土台</td>
+              <td>BR1〜3</td>
+            </tr>
+            <tr>
+              <td>u2 計算</td>
+              <td>順算・逆算・丸め・桁(旧システムと同じ数値)</td>
+              <td>BR20〜27</td>
+            </tr>
+            <tr>
+              <td>u3 マスタ</td>
+              <td>取引先・配合・骨材などのマスタ</td>
+              <td>BR10〜16</td>
+            </tr>
+            <tr>
+              <td>u4 出荷計画</td>
+              <td>出荷予定の登録・一覧</td>
+              <td>BR30〜36</td>
+            </tr>
+            <tr>
+              <td>u5 出荷実績</td>
+              <td>伝票の登録・修正・削除</td>
+              <td>BR40〜46</td>
+            </tr>
+            <tr>
+              <td>u6 動的荷重</td>
+              <td>動的荷重の計算と反映</td>
+              <td>BR50〜55</td>
+            </tr>
+            <tr>
+              <td>u7 帳票</td>
+              <td>納入書・単位量計量印字記録の印字とページ分け</td>
+              <td>BR60〜66</td>
+            </tr>
+            <tr>
+              <td>u8 開発用ツール</td>
+              <td>旧 DB の取り込み、旧アプリとの数値の突き合わせ</td>
+              <td>(NFR8.67〜 ほか)</td>
+            </tr>
+          </table>
+          <h3>人が下した主な決定</h3>
+          <ul>
+            <li>
+              最初の依頼: 旧システムの出荷処理を調べ、Web
+              システムに刷新する。旧システムは読むだけ。公開リポジトリなので、サンプルデータは架空にする。
+            </li>
+            <li>
+              進め方: 作業ブランチは
+              <code>develop</code>、テストは「先に実装して、あとから書く」(test-after)、行カバレッジ
+              80% 以上、テストは手元で実行、整形は Prettier と ESLint。
+            </li>
+            <li>
+              各ユニットの実装計画の承認(8 ユニットに加えて、修正の計画 2 回)。u7
+              のページ分けは「数値と区切りは厳密、位置は近似」、帳票の API の追加は「足す」。
+            </li>
+            <li>「起動のバッチファイルを作る」(<code>start.bat</code>)。</li>
+            <li>
+              Build and Test の失敗の扱いを 3 回判断した: u2 の遅さは「Retry with fix」、u7
+              のテスト不足は「Retry with fix」、残りの未確認 23 件は「Accept failure」。
+            </li>
+            <li>CI Pipeline の扱い: 自動実行の設定は作らず、手元の確認手順として文書にする。</li>
+          </ul>
+          <p>
+            選択式の確認(計画の承認、失敗の扱い、方針の選択など)を、この会話で
+            <b>84 回</b>出した <span class="tag j">実測</span>(同じ質問を出し直した分を含む)。
+          </p>
+        </section>
+
+        <section id="c4">
+          <h2>4. テスト結果</h2>
+          <h3>
+            いまの結果(<span class="tag j">実測</span>、2026-12-17、最後のユニット u7
+            の確認として実行した <code>npm run check</code>)
+          </h3>
+          <table>
+            <tr>
+              <th>コマンド</th>
+              <th>結果</th>
+            </tr>
+            <tr>
+              <td><code>npm run check</code></td>
+              <td>
+                終了コード 0。119 ファイル、<b>1,888 通過</b>、36 スキップ、失敗 0。行カバレッジ
+                97.53%(6042/6195)。<code>src/calc</code> は 97.32%、<code>tools</code> は 93〜97%
+              </td>
+            </tr>
+            <tr>
+              <td><code>npx vitest run --project timing</code></td>
+              <td>10 ファイル 50 件通過(CPU が静かなときに 3 回。負荷 4〜21%)</td>
+            </tr>
+            <tr>
+              <td><code>npm audit</code></td>
+              <td>脆弱性 0 件</td>
+            </tr>
+            <tr>
+              <td>ユニット別(<code>tests/u1</code>〜<code>u8</code>)</td>
+              <td>
+                140 / 168 / 366 / 251 / 234 / 275 / 229 / 261 件、計 1,924 件(1,888 + 時間のテスト
+                36)
+              </td>
+            </tr>
+          </table>
+          <div class="note">
+            時間のテスト 36
+            件は、カバレッジ計測中は(計測が遅くなるため)外し、別のコマンドで実行する決まり。静かなときは通るが、<b>パソコンが忙しいと割れる</b>(7
+            章)。
+          </div>
+          <h3>Build and Test の確認表(<span class="tag h">報告</span>)</h3>
+          <table>
+            <tr>
+              <th>回</th>
+              <th class="n">Met</th>
+              <th class="n">Not Met</th>
+              <th class="n">Unverified</th>
+              <th class="n">N/A</th>
+              <th>きっかけ</th>
+            </tr>
+            <tr>
+              <td>1 回目</td>
+              <td class="n">230</td>
+              <td class="n">1</td>
+              <td class="n">25</td>
+              <td class="n">1</td>
+              <td>u2 の 1 伝票 20 ミリ秒が 24 ミリ秒前後で Not Met</td>
+            </tr>
+            <tr>
+              <td>2 回目(修正 1 のあと)</td>
+              <td class="n">231</td>
+              <td class="n">0</td>
+              <td class="n">25</td>
+              <td class="n">1</td>
+              <td>納入書の会社名・工場名の印字を確かめるテストがない(2 件)</td>
+            </tr>
+            <tr>
+              <td>3 回目(修正 2 のあと)</td>
+              <td class="n"><b>233</b></td>
+              <td class="n"><b>0</b></td>
+              <td class="n"><b>23</b></td>
+              <td class="n">1</td>
+              <td>残りはコードでは解消できない → 人が Accept failure</td>
+            </tr>
+          </table>
+          <p>N/A の 1 件は、CI の義務(「CI は使わない」方針のため、CI の段階が持つ)。</p>
+          <h3>残る未確認 23 件</h3>
+          <table>
+            <tr>
+              <th>区分</th>
+              <th class="n">件数</th>
+              <th>内容</th>
+            </tr>
+            <tr>
+              <td>実ブラウザで未実施</td>
+              <td class="n">19</td>
+              <td>
+                画面の表示・印刷・表示崩れなどの目標(u1 NFR3.1/3.2/4.1、u3〜u7
+                の画面・印刷、G/NFR9-e2e)。Node と jsdom では通過しているが、実ブラウザでの確認は 1
+                件もない
+              </td>
+            </tr>
+            <tr>
+              <td>人の作業</td>
+              <td class="n">4</td>
+              <td>u8 の FR9.3(旧アプリとの全件の突き合わせ)、NFR6.10(b)、NFR7.57、NFR8.75(b)</td>
+            </tr>
+          </table>
+          <h3>テストの種類と、確かめていること</h3>
+          <table>
+            <tr>
+              <th>種類</th>
+              <th>確かめていること</th>
+              <th>札</th>
+            </tr>
+            <tr>
+              <td>ユニットのテスト</td>
+              <td>
+                規則(BR)ごとに、テストの名前から規則に追える。例: u2 は丸め・桁・順序、u7
+                はページ分け(整数で比べる)
+              </td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>時間のテスト</td>
+              <td>
+                u2 の 1 伝票 20 ミリ秒・36 伝票 1 秒、u7 のページ分け、u8 の取り込み 5 秒以内など
+              </td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>画面のテスト</td>
+              <td>jsdom 上での画面の表示・操作(実ブラウザではない)</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>旧 DB との突き合わせ(u8)</td>
+              <td>
+                取り込みと突き合わせの道具そのものを、架空の旧 DB
+                でテスト。旧アプリの実際の出力との照合は未実施
+              </td>
+              <td><span class="tag h">報告</span></td>
+            </tr>
+            <tr>
+              <td>実ブラウザの動作テスト</td>
+              <td>なし(未実施)</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+          </table>
+        </section>
+        <section id="c5">
+          <h2>5. 数字で見る</h2>
+          <h3>コードの量(<span class="tag j">実測</span>、空行を除く)</h3>
+          <table>
+            <tr>
+              <th>場所</th>
+              <th class="n">ファイル</th>
+              <th class="n">行数</th>
+            </tr>
+            <tr>
+              <td>実装: <code>src/</code>(calc・server・shared・web)</td>
+              <td class="n">237</td>
+              <td class="n">19,346</td>
+            </tr>
+            <tr>
+              <td>実装: <code>tools/</code>(取り込み・突き合わせ)</td>
+              <td class="n">37</td>
+              <td class="n">3,219</td>
+            </tr>
+            <tr>
+              <td><b>実装 計</b></td>
+              <td class="n">274</td>
+              <td class="n"><b>22,565</b></td>
+            </tr>
+            <tr>
+              <td><b>テスト</b>(<code>tests/</code>、ts/tsx)(テスト : 実装 = 1.03 : 1)</td>
+              <td class="n">157</td>
+              <td class="n"><b>23,286</b></td>
+            </tr>
+            <tr>
+              <td>設計・計画・レビュー・記録の文書(Markdown)</td>
+              <td class="n">317</td>
+              <td class="n">43,432</td>
+            </tr>
+            <tr>
+              <td>
+                追跡・取り込みなどの JSON(<code>traceability.json</code>、<code
+                  >source-manifest.json</code
+                >
+                ほか)
+              </td>
+              <td class="n">135</td>
+              <td class="n">11,547</td>
+            </tr>
+          </table>
+          <p class="sub">
+            数えた範囲: <code>src</code>・<code>tools</code>・<code>tests</code>
+            の ts/tsx と、作業の記録フォルダ配下の Markdown・JSON。除外:
+            node_modules、dist、coverage、local-data。コミット前なので、Git
+            の追跡ではなくファイルの数。
+          </p>
+          <h3>要件・規則・レビュー(<span class="tag j">実測</span>)</h3>
+          <table>
+            <tr>
+              <th>項目</th>
+              <th class="n">件数</th>
+            </tr>
+            <tr>
+              <td>機能要件(FR 番号)</td>
+              <td class="n">43</td>
+            </tr>
+            <tr>
+              <td>受け入れ条件(AC 番号、ストーリー)</td>
+              <td class="n">91</td>
+            </tr>
+            <tr>
+              <td>業務規則(BR 番号、ユニットの設計)</td>
+              <td class="n">179</td>
+            </tr>
+            <tr>
+              <td>確認する目標の総数(Build and Test の確認表)</td>
+              <td class="n">257</td>
+            </tr>
+            <tr>
+              <td>レビューの記録(構想〜実装。READY 39 / NOT-READY 15)</td>
+              <td class="n">54</td>
+            </tr>
+          </table>
+          <h3>作業時間(<span class="tag s">推定</span>)</h3>
+          <p>
+            会話の記録の時刻から、<b>間隔が 10 分以内の連続を「作業中」とみなして合算</b>した。12-09
+            11:55 〜 12-17 18:07、暦上の経過は 約 198 時間、合算は
+            <b>約 15.7 時間</b>。記録された時刻は実測だが、「10
+            分」の線引きは私の設定なので、全体の札は推定とする。
+          </p>
+          <p class="sub">
+            エージェントの実行中の待ちも、間隔が 10 分以内なら作業中に入る(ユニットの確認
+            <code>npm run check</code>
+            が約 4〜6 分、手順の管理ツールの応答が 10
+            分を超えることもある)。人が実際に画面を見て考えていた時間は、記録から分からない。
+          </p>
+          <h3>エージェントの作業(完了通知の値。<span class="tag h">報告</span>)</h3>
+          <table>
+            <tr>
+              <th>項目</th>
+              <th class="n">値</th>
+            </tr>
+            <tr>
+              <td>完了通知の件数(担当ごとに最後の値を採用)</td>
+              <td class="n">88</td>
+            </tr>
+            <tr>
+              <td>トークンの合計</td>
+              <td class="n">14,041,546</td>
+            </tr>
+            <tr>
+              <td>ツール呼び出しの合計</td>
+              <td class="n">2,147</td>
+            </tr>
+            <tr>
+              <td>実行時間の合計(分。並列・再開の重なりを含む)</td>
+              <td class="n">1,643</td>
+            </tr>
+          </table>
+          <p class="sub">
+            トークンは、各担当の完了通知に出る値の合計。進行役(この会話そのもの)の分は含まれない。入力・出力・キャッシュ読み込みの内訳は分からない。時間は重なりを含むため、作業時間ではない。Claude
+            のプランの使用量への換算は書かない。
+          </p>
+          <h3>人とのやりとり(会話の記録を集計)</h3>
+          <table>
+            <tr>
+              <th>区分</th>
+              <th class="n">件数</th>
+              <th>札</th>
+            </tr>
+            <tr>
+              <td>人の自由な発言(通知・自動の連絡を除く)</td>
+              <td class="n">16</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>うち「ＯＫです」「1」「next」などの合図だけ</td>
+              <td class="n">4</td>
+              <td><span class="tag s">推定</span>(分類は私の判断)</td>
+            </tr>
+            <tr>
+              <td>選択式の確認の呼び出し</td>
+              <td class="n">84</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+          </table>
+          <h3>他のツールと並べるための共通表</h3>
+          <table>
+            <tr>
+              <th>項目</th>
+              <th>値</th>
+              <th>札</th>
+            </tr>
+            <tr>
+              <td>コミット数</td>
+              <td>0(コミットしていない。セットアップのコミット 1 件のみ)</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>最初〜最後の時間の幅</td>
+              <td>12-09 11:55 〜 12-17 18:07(約 198 時間)。作業時間の見積もりは 約 15.7 時間</td>
+              <td><span class="tag j">実測</span><span class="tag s">推定</span></td>
+            </tr>
+            <tr>
+              <td>自動テストの件数(通過／スキップ／失敗)</td>
+              <td>1,888 ／ 36(時間のテスト。別に 50 件通過)／ 0</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>実ブラウザの動作テストの件数</td>
+              <td>0(未実施)</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>実装コード(src・tools)の行数</td>
+              <td>22,565</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>テストコードの行数</td>
+              <td>23,286</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>設計・調査の文書の行数</td>
+              <td>43,432(Markdown 317 本)</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>サブエージェント(または並列の作業者)の数</td>
+              <td>81 回の呼び出し(担当 7 種)</td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+            <tr>
+              <td>人の発言の回数(うち合図だけ)</td>
+              <td>16(うち合図 4)</td>
+              <td><span class="tag j">実測</span><span class="tag s">推定</span></td>
+            </tr>
+            <tr>
+              <td>サブエージェントのトークンの合計</td>
+              <td>14,041,546(進行役の分は含まない)</td>
+              <td><span class="tag h">報告</span></td>
+            </tr>
+            <tr>
+              <td>旧 DB を移行して、全件・全列が一致したか</td>
+              <td>
+                未実施。取り込み・突き合わせの道具は作ったが、旧アプリの実際の数値との照合は人の作業として残っている(FR9.3
+                は未達)
+              </td>
+              <td><span class="tag h">報告</span></td>
+            </tr>
+            <tr>
+              <td>独立したコードレビューをしたか</td>
+              <td>
+                人による独立したレビューは未実施。ツール内のレビュー(architecture-reviewer)を 54
+                回実施。同じモデルの別の担当で、独立した目ではない
+              </td>
+              <td><span class="tag j">実測</span></td>
+            </tr>
+          </table>
+        </section>
+
+        <section id="c6">
+          <h2>6. 何が効率的だったか</h2>
+          <ul>
+            <li>
+              <b>構想から計画までを半日で一通り</b>: 要求の取り込みから配分計画まで、約 2 時間 40
+              分で終えた。要件(FR 43、AC 91)は、段階ごとに追跡の表で結んである。
+            </li>
+            <li>
+              <b>ユニットごとの確認(<code>npm run check</code>)が、毎回の「完了」の根拠になった</b>:
+              ユニットの完了のたびに、型・ESLint・整形・ビルド・テスト・カバレッジを通し、通ってから承認した。「テストが通ったと思う」で先に進まない。
+            </li>
+            <li>
+              <b>レビューが実際の不具合を、実装の前後で拾った</b>: 54 件のレビューのうち、13
+              件が最初の判定で NOT-READY。例: u8 の「比べた値が 0 件なのに成功(終了コード
+              0)と出る」(Blocking)、「全件比較済み」の判定が伝票ごとで項目ごとでなかったこと、u2
+              の設計文書の「状態を持たない」が、実装の使い回しと食い違っていたこと。
+            </li>
+            <li>
+              <b>Build and Test が「成功」とは言わなかった</b>: Unverified
+              が残る間は失敗として扱い、u2 の遅さ(Not Met)と u7
+              のテスト不足(Unverified)を、修正の候補つきで人に聞いた。2 回やり直した結果、Met が 230
+              → 233、Not Met が 1 → 0 になった。
+            </li>
+            <li>
+              <b>計画・追跡・自動チェックが、文書の穴を機械的に見つけた</b>:
+              追跡の自動チェックで、AC2.4.2・AC2.4.4
+              の担当ユニットがない(どのテストも確かめていない)ことが分かった。人が読むだけでは見落としやすい穴。
+            </li>
+            <li>
+              <b>人の決める場所がはっきりしていた</b>: 計画の承認、失敗の扱い、方針の食い違い(「CI
+              は使わない」と CI の段階)は、すべて人に聞いてから進んだ。
+            </li>
+          </ul>
+          <p>効率が上がらなかった点は 9 章に書く。</p>
+        </section>
+        <section id="c7">
+          <h2>7. 途中で見つかった問題</h2>
+          <table>
+            <tr>
+              <th>#</th>
+              <th>どこで</th>
+              <th>何が</th>
+              <th>誰が・どうやって見つけたか、どうしたか</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>設計・要件のレビュー</td>
+              <td>
+                13 件が最初の判定で NOT-READY。u4 の機能設計は、2 回目の判定も NOT-READY(記録上)
+              </td>
+              <td>
+                レビュー担当。指摘を直して再レビュー
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>u8 実装のレビュー</td>
+              <td>
+                比べた値が 0 件でも終了コード 0
+                になる(Blocking)。「全件」の判定が、項目の完全性を見ていない (Major)
+              </td>
+              <td>
+                レビュー担当。終了コードと truth ファイルの
+                <code>complete: true</code>
+                の条件を直し、テスト 3 件を追加
+                <span class="tag h">報告</span>
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>u5 の画面テスト</td>
+              <td>カバレッジ計測の負荷で、待ち時間(既定 1 秒)が足りず、テストが落ちた</td>
+              <td>
+                進行役が、待ちの上限だけを 5
+                秒に伸ばした(<code>tests/u1/web/setup.ts</code>)。期待は変えていない。人の確認が要る点として記録
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Build and Test(1 回目)</td>
+              <td>u2 の 1 伝票 20 ミリ秒の目標が、24 ミリ秒前後で Not Met。目標は下げず修正</td>
+              <td>
+                品質担当と進行役の再実行。修正 1(計算の使い回し・除算の重複・二重の丸めの省略)で 約
+                3 割速くした。戻り値は前後で約 12,000 通り一致
+                <span class="tag h">報告</span>
+              </td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Build and Test(2 回目)</td>
+              <td>
+                納入書の会社名・工場名の印字(AC2.4.2・AC2.4.4)を確かめるテストがない。u3 は「印字は
+                u7」としたが、u7 は追跡していなかった
+              </td>
+              <td>
+                品質担当(追跡の確認)。修正 2 で u7 にテスト 11 件を追加。印字の不具合はなかった
+                <span class="tag h">報告</span>
+              </td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td>Build and Test(3 回目)</td>
+              <td>別のプロジェクトのテストが CPU を約 395% 使っていて、時間のテストが割れた</td>
+              <td>
+                品質担当。目標は下げず、そのプロセスがいないことを確かめてやり直したら通った。「余裕は小さい」をゲートで人に伝えた
+                <span class="tag h">報告</span>
+              </td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>u2 の設計文書</td>
+              <td>
+                古い時間目標(5 ミリ秒 / 0.2 秒)が残っていた(正しくは 20 ミリ秒 / 1
+                秒)。「状態を持たない」の文が、実装の使い回しと 食い違った
+              </td>
+              <td>
+                品質担当・レビュー担当。文書を直した
+                <span class="tag h">報告</span>
+              </td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td>エージェントの作業の進め方</td>
+              <td>
+                u7 と u8
+                の実装担当が、ファイルの書き込みにシェルを使った(決まりは、専用の書き込みツール)。待機中の
+                python を 2 つ残した
+              </td>
+              <td>
+                進行役が見つけて、待機中のものだけを止めた
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>待ち</td>
+              <td>u8 の実装担当が、すでに終わったテストの完了を待ち続けた</td>
+              <td>
+                人が「動いてる?」と聞いた。進行役が状況を確認
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>レビューの記録</td>
+              <td>u7 のレビュー担当が、指定のレビューファイルに書かず、答えに書いた</td>
+              <td>
+                進行役が、本人に書き直しを依頼した
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>ツールの案内</td>
+              <td>英語の質問が出て、人が「何を聞かれているか分からない」と聞いた</td>
+              <td>
+                進行役が、日本語で意味と選び方を説明
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>待ち時間</td>
+              <td>
+                次の手順を聞く操作が十数分かかった。ユニットの確認は 1 回 4〜6 分で、120
+                秒を超えると背景に回る
+              </td>
+              <td>
+                完了の通知を待った。人から「動いてる?」と 3 回聞かれた
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>方針の食い違い</td>
+              <td>チームの決まりは「CI は使わない」だが、計画には CI Pipeline の段階がある</td>
+              <td>
+                進行役が人に聞いた。「手元の確認手順として文書にする」を選択
+                <span class="tag j">実測</span>
+              </td>
+            </tr>
+            <tr>
+              <td>14</td>
+              <td>やり直しの記録</td>
+              <td>ユニットを開き直すと、実装計画の手順 1〜17 のチェックが全部未完了に戻る</td>
+              <td>
+                追加した手順だけを実施して進めた。意図した動作かは未確認
+                <span class="tag h">報告</span>
+              </td>
+            </tr>
+          </table>
+        </section>
+
+        <section id="c8">
+          <h2>8. AI-DLC の優れているところ(今回効いた点)</h2>
+          <ul>
+            <li>
+              <b>人が決める場所が、段階とゲートで決まっている</b>:
+              計画の承認、失敗の扱い、方針の食い違いは、人の回答がないと先に進まない。今回、8
+              ユニットの計画に加えて修正の計画 2 回、失敗の扱い 3 回を人が決めた。
+            </li>
+            <li>
+              <b>「成功」の判定が、印象ではなく規則</b>: Unverified や Not Met
+              が残ると失敗として扱い、どこで確かめたか(Node・jsdom・実ブラウザ)を書き分ける。今回、Met
+              が 231 でも「失敗」と言い、23 件の未確認を人に示した。
+            </li>
+            <li>
+              <b>失敗したら、上限つきで前の段階に戻れる</b>: Build and Test
+              の失敗が、実装の見直し(最大 3 回)に直結し、記録が追記だけで残る。2 回使い、残り 1
+              回。目標を下げる直し方は許されない。
+            </li>
+            <li>
+              <b>追跡が機械的に確かめられる</b>:
+              要件・規則・テスト・実装が追跡の表で結ばれ、自動チェックが穴を見つける。AC2.4.2・AC2.4.4
+              の穴は、これで見つかった。
+            </li>
+            <li>
+              <b>レビューが別の担当で、記録が残る</b>: 実装した担当とは別のレビュー担当が見る。54
+              件のレビューが、ユニットの文書の一部として残る。
+            </li>
+            <li>
+              <b>決定と理由が、あとから読める</b>:
+              計画、レビュー、失敗の診断、人の決定が、記録に残る。
+            </li>
+          </ul>
+        </section>
+
+        <section id="c9">
+          <h2>9. 限界と課題</h2>
+          <ul>
+            <li>
+              <b>成功の基準(旧システムと同じ数値)が、まだ確かめられていない</b>:
+              旧アプリの数値の写し取りは人の作業で、未実施。FR9.3
+              は未達のまま。進め方(全件を手で写す、PDF から取り出す、あきらめる)も未決定。
+            </li>
+            <li>
+              <b>実ブラウザでの確認は 1 件もない</b>: 画面・印刷・キー操作は、jsdom での確認のみ。19
+              件の目標が未確認。実ブラウザの道具は入れていない。
+            </li>
+            <li>
+              <b>人による独立したコードレビューは未実施</b>:
+              ツール内のレビューは、同じモデルの別の担当で、独立した目ではない。
+            </li>
+            <li>
+              <b>時間のテストは、パソコンの負荷で割れる</b>: u2 の 1 伝票 20
+              ミリ秒は、静かなときに通るが、余裕は小さい(実装担当の測定は 14〜20
+              ミリ秒)。別の測定にするか、目標を見直すかは、人の判断。
+            </li>
+            <li>
+              <b>エージェントの作業の規律は、人が見ていないと崩れる</b>:
+              シェルでのファイル書き込み、待機中のプロセスの置き去り、完了済みの実行を待ち続ける、レビューを書き込まない、などが起きた。決まりは書いてあるが、守らせる仕組みはなく、人が気づいて直した。
+            </li>
+            <li>
+              <b>手順が重く、待ちが長い</b>: ユニットの確認が 1 回 4〜6
+              分、管理ツールの応答が十数分になることもあった。人が「動いてる?」と聞く場面が 3
+              回あった。
+            </li>
+            <li>
+              <b>取り込みの設計に弱い点がある</b>(u8): 旧 DB の取り込みは、u3〜u6
+              の業務チェックを通らず直接書き込む。あとで画面から保存し直すと、取り込んだ値が弾かれる場合がある。
+            </li>
+            <li>
+              <b>人の確認が要る解釈が残っている</b>: u8 の「納入書だけ
+              <code>complete: true</code>
+              の伝票も、全件比較に数える」解釈(M1)と、<code>tests/u1/web/setup.ts</code>
+              の待ち時間の変更(1 秒 → 5 秒)。
+            </li>
+            <li>
+              <b>公平な比較ではない</b>:
+              ほかのやり方と同じ条件で比べていない。トークンは進行役の分を含まず、時間は暦の経過と、10
+              分以内の連続の合算で、実際の作業時間ではない。
+            </li>
+            <li>
+              <b>見送った小さな点</b>: u4 の再取得の分岐のテスト、u3 の 50
+              行を超えるルート登録、<code>keyTupleQuery</code> が u4・u5・u6 で重複、u7
+              の手動の画面・印刷確認、u7 の行見出しの近似。
+            </li>
+          </ul>
+        </section>
+
+        <section id="c10">
+          <h2>10. どんなプロジェクトに合うか／合いにくいか</h2>
+          <table>
+            <tr>
+              <th>合う</th>
+              <th>合いにくい</th>
+            </tr>
+            <tr>
+              <td>
+                <ul>
+                  <li>
+                    要件・設計・実装・試験の記録を残し、あとから説明する必要がある(引き継ぎ、監査)
+                  </li>
+                  <li>判断できる人が付き合える(計画・失敗の扱いを、その場で決められる)</li>
+                  <li>ユニットに分けられ、ユニットごとに確認コマンドで合否を出せる</li>
+                  <li>「通った」の根拠を、規則で縛りたい(Unverified を成功にしない)</li>
+                  <li>数十の目標・規則を、追跡の表で結んで管理したい</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>小さな使い捨てのツール(段階と承認の手順が、作業より重い)</li>
+                  <li>承認する人がおらず、AI だけで完結させたい場合</li>
+                  <li>
+                    実機・実ブラウザ・旧システムの実行など、人でないと確かめられないことが、成功の基準の中心にある場合(今回の
+                    FR9.3 や画面の確認が該当)
+                  </li>
+                  <li>
+                    待ち時間が許されない場合(管理ツールの応答や確認コマンドが数分〜十数分かかる)
+                  </li>
+                  <li>エージェントの作業の規律を、人が見張れない場合</li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+          <p class="sub">
+            この表は今回の 1 件の経験にもとづく見立てで、他のシステムで確かめたものではない。
+          </p>
+        </section>
+
+        <section id="c11">
+          <h2>11. 次にやること</h2>
+          <ol>
+            <li>
+              旧アプリの数値の写し取り(FR9.3)を、どの進め方で行うか決める。全件を手で写すなら、旧アプリを起動して、伝票ごとに納入書と単位量の数値を、突き合わせ用の
+              truth ファイルに書く(<code>complete: true</code>
+              の条件は 9 章の M1 の確認が先)。
+            </li>
+            <li>
+              実ブラウザでの確認(表示・印刷・キー操作)を、人が行うか、Playwright
+              等の道具を入れて自動化するか決める(未確認 19 件)。
+            </li>
+            <li>
+              u2 の時間の目標(20 ミリ秒)の余裕を、別の測定で確かめるか、目標を見直すか決める。
+            </li>
+            <li>9 章の「人の確認が要る解釈」2 件(M1、待ち時間の変更)の承認。</li>
+            <li>
+              手元の確認手順(<code>npm run check</code
+              >)を、機械的に強制するか(コミット前のフック等)決める。
+            </li>
+            <li>
+              コミットの前に、サンプルデータに実データ(実在の取引先名・単価)が混ざっていないか確認する。<code
+                >start.bat</code
+              >
+              を含めるかも決める。
+            </li>
+            <li>人による独立したコードレビュー。</li>
+          </ol>
+        </section>
+
+        <footer>
+          集計日: 2026-12-17。出典:
+          この作業の会話の記録、作業の記録フォルダにある状態・レビュー・Build and Test
+          の文書、このリポジトリのテスト実行結果とファイル数。「札」の意味は左の目次の下を参照。実在の取引先名・単価は含まない。
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

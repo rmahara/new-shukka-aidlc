@@ -1,0 +1,476 @@
+{
+  "stage": "code-generation",
+  "unit": "u5-shipping-record",
+  "upstream_ids": [
+    "AC4.1.1",
+    "AC4.1.2",
+    "AC4.1.3",
+    "AC4.1.4",
+    "AC4.2.1",
+    "AC4.2.2",
+    "AC4.2.3",
+    "AC4.2.4",
+    "AC4.2.5",
+    "NFR9.10",
+    "NFR9.6",
+    "NFR9.11",
+    "NFR9.12",
+    "NFR9.8",
+    "NFR9.13",
+    "NFR3.8",
+    "NFR4.5",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.4",
+    "NFR8.1",
+    "NFR8.20",
+    "NFR8.24",
+    "NFR8.31",
+    "NFR8.35",
+    "NFR8.40",
+    "NFR8.43",
+    "NFR8.44",
+    "NFR8.13",
+    "NFR8.36",
+    "NFR8.45",
+    "NFR8.46",
+    "NFR8.8",
+    "NFR8.19",
+    "NFR8.28",
+    "NFR8.29",
+    "NFR8.47",
+    "NFR8.48",
+    "NFR7.27",
+    "NFR2.7",
+    "NFR2.8",
+    "NFR2.4",
+    "NFR2.9",
+    "NFR2.10",
+    "NFR7.2",
+    "NFR7.28",
+    "NFR7.29",
+    "NFR7.22",
+    "NFR1.10",
+    "NFR7.30",
+    "NFR7.5",
+    "NFR7.23",
+    "NFR7.31",
+    "NFR7.24",
+    "NFR7.32",
+    "NFR7.8",
+    "NFR7.33",
+    "NFR7.9",
+    "NFR6.6",
+    "BR40.1",
+    "BR40.2",
+    "BR40.3",
+    "BR41.4",
+    "BR41.1",
+    "BR41.2",
+    "BR41.3",
+    "BR42.1",
+    "BR43.1",
+    "BR43.3",
+    "BR43.2",
+    "BR44.1",
+    "BR44.2",
+    "BR45.1",
+    "BR45.2",
+    "BR46.1",
+    "NFR8.49",
+    "NFR5.5",
+    "NFR8.50"
+  ],
+  "coverage": [
+    {
+      "id": "AC4.1.1",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "AC4.1.2",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "AC4.1.3",
+      "status": "OK",
+      "target": "tests/u5/server/validation.test.ts"
+    },
+    {
+      "id": "AC4.1.4",
+      "status": "OK",
+      "target": "tests/u5/server/concurrency.test.ts"
+    },
+    {
+      "id": "AC4.2.1",
+      "status": "OK",
+      "target": "tests/u5/server/reference.test.ts"
+    },
+    {
+      "id": "AC4.2.2",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "AC4.2.3",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "AC4.2.4",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "AC4.2.5",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "NFR9.10",
+      "status": "OK",
+      "target": "tests/u5/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.6",
+      "status": "OK",
+      "target": "tests/u5/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.11",
+      "status": "OK",
+      "target": "tests/u5/server/reference.test.ts"
+    },
+    {
+      "id": "NFR9.12",
+      "status": "OK",
+      "target": "tests/u5/server/stores.test.ts"
+    },
+    {
+      "id": "NFR9.8",
+      "status": "OK",
+      "target": "tests/u5/server/stores.test.ts"
+    },
+    {
+      "id": "NFR9.13",
+      "status": "OK",
+      "target": "tests/u5/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR3.8",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "NFR4.5",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "NFR8.1",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.20",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.24",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.31",
+      "status": "OK",
+      "target": "tests/u5/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.35",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.40",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.43",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.44",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.13",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.36",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.45",
+      "status": "OK",
+      "target": "tests/u5/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.46",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.8",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.19",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.28",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR8.29",
+      "status": "OK",
+      "target": "tests/u5/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.47",
+      "status": "OK",
+      "target": "tests/u5/server/logging.test.ts"
+    },
+    {
+      "id": "NFR8.48",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.27",
+      "status": "OK",
+      "target": "tests/u5/server/stores.test.ts"
+    },
+    {
+      "id": "NFR2.7",
+      "status": "OK",
+      "target": "tests/u5/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR2.8",
+      "status": "OK",
+      "target": "tests/u5/server/stores.test.ts"
+    },
+    {
+      "id": "NFR2.4",
+      "status": "OK",
+      "target": "tests/u5/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR2.9",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "NFR2.10",
+      "status": "OK",
+      "target": "tests/u5/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR7.2",
+      "status": "OK",
+      "target": "tests/u5/server/concurrency.test.ts"
+    },
+    {
+      "id": "NFR7.28",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "NFR7.29",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "NFR7.22",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "NFR1.10",
+      "status": "OK",
+      "target": "tests/u5/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.30",
+      "status": "OK",
+      "target": "tests/u5/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.5",
+      "status": "OK",
+      "target": "tests/u5/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.23",
+      "status": "OK",
+      "target": "tests/u5/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.31",
+      "status": "OK",
+      "target": "tests/u5/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.24",
+      "status": "OK",
+      "target": "tests/u5/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.32",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.8",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.33",
+      "status": "N/A",
+      "target": "README の手順（u3 で書いた 1 行）が u5 の表にもそのまま当てはまる。検証するテストはなく、README は変更していない（code-summary.md の「実行していないテスト・未確認のこと」を参照）"
+    },
+    {
+      "id": "NFR7.9",
+      "status": "OK",
+      "target": "tests/u5/server/schema.test.ts"
+    },
+    {
+      "id": "NFR6.6",
+      "status": "N/A",
+      "target": "行カバレッジの下限は、設定（`vitest.config.ts`）と `npm run check` の実行で確かめる。単一のテストファイルでは検証されない（結果は code-summary.md のテストの節）"
+    },
+    {
+      "id": "BR40.1",
+      "status": "OK",
+      "target": "tests/u5/server/api.test.ts"
+    },
+    {
+      "id": "BR40.2",
+      "status": "OK",
+      "target": "tests/u5/server/validation.test.ts"
+    },
+    {
+      "id": "BR40.3",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "BR41.4",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "BR41.1",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "BR41.2",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "BR41.3",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "BR42.1",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "BR43.1",
+      "status": "OK",
+      "target": "tests/u5/server/slipService.test.ts"
+    },
+    {
+      "id": "BR43.3",
+      "status": "OK",
+      "target": "tests/u5/server/guard.test.ts"
+    },
+    {
+      "id": "BR43.2",
+      "status": "OK",
+      "target": "tests/u5/server/guard.test.ts"
+    },
+    {
+      "id": "BR44.1",
+      "status": "OK",
+      "target": "tests/u5/server/reference.test.ts"
+    },
+    {
+      "id": "BR44.2",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "BR45.1",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "BR45.2",
+      "status": "OK",
+      "target": "tests/u5/web/slips.test.tsx"
+    },
+    {
+      "id": "BR46.1",
+      "status": "OK",
+      "target": "tests/u5/server/reference.test.ts"
+    },
+    {
+      "id": "NFR8.49",
+      "status": "OK",
+      "target": "tests/u5/server/logging.test.ts"
+    },
+    {
+      "id": "NFR5.5",
+      "status": "OK",
+      "target": "tests/u5/server/logging.test.ts"
+    },
+    {
+      "id": "NFR8.50",
+      "status": "OK",
+      "target": "tests/u5/server/guard.test.ts"
+    }
+  ]
+}

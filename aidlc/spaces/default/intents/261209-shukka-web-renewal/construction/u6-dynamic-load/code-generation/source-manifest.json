@@ -1,0 +1,190 @@
+{
+  "stage": "code-generation",
+  "unit": "u6-dynamic-load",
+  "version": 1,
+  "writes": [
+    {
+      "path": "src/server/batch/batchKey.ts"
+    },
+    {
+      "path": "src/server/batch/batchService.ts"
+    },
+    {
+      "path": "src/server/batch/batchStore.ts"
+    },
+    {
+      "path": "src/server/batch/batchTarget.ts"
+    },
+    {
+      "path": "src/server/batch/batchTransaction.ts"
+    },
+    {
+      "path": "src/server/batch/guards.ts"
+    },
+    {
+      "path": "src/server/batch/index.ts"
+    },
+    {
+      "path": "src/server/batch/keyTupleQuery.ts"
+    },
+    {
+      "path": "src/server/batch/limits.ts"
+    },
+    {
+      "path": "src/server/batch/lineContext.ts"
+    },
+    {
+      "path": "src/server/batch/lineStore.ts"
+    },
+    {
+      "path": "src/server/batch/module.ts"
+    },
+    {
+      "path": "src/server/batch/operationLog.ts"
+    },
+    {
+      "path": "src/server/batch/reference.ts"
+    },
+    {
+      "path": "src/server/batch/routes.ts"
+    },
+    {
+      "path": "src/server/batch/schemas.ts"
+    },
+    {
+      "path": "src/server/batch/screenReader.ts"
+    },
+    {
+      "path": "src/server/batch/types.ts"
+    },
+    {
+      "path": "src/server/batch/validateBatchInput.ts"
+    },
+    {
+      "path": "src/server/batch/validateBatchLines.ts"
+    },
+    {
+      "path": "src/web/batch/BatchFields.tsx"
+    },
+    {
+      "path": "src/web/batch/BatchLinesTable.tsx"
+    },
+    {
+      "path": "src/web/batch/BatchList.tsx"
+    },
+    {
+      "path": "src/web/batch/BatchesScreen.tsx"
+    },
+    {
+      "path": "src/web/batch/api.ts"
+    },
+    {
+      "path": "src/web/batch/batch.css"
+    },
+    {
+      "path": "src/web/batch/batchChecks.ts"
+    },
+    {
+      "path": "src/web/batch/batchLines.ts"
+    },
+    {
+      "path": "src/web/batch/types.ts"
+    },
+    {
+      "path": "src/web/batch/useBatchData.ts"
+    },
+    {
+      "path": "src/web/batch/useBatchEditor.ts"
+    },
+    {
+      "path": "tests/u6/server/api.test.ts"
+    },
+    {
+      "path": "tests/u6/server/batchService.test.ts"
+    },
+    {
+      "path": "tests/u6/server/concurrency.test.ts"
+    },
+    {
+      "path": "tests/u6/server/guard.test.ts"
+    },
+    {
+      "path": "tests/u6/server/lintRules.test.ts"
+    },
+    {
+      "path": "tests/u6/server/logging.test.ts"
+    },
+    {
+      "path": "tests/u6/server/reference.test.ts"
+    },
+    {
+      "path": "tests/u6/server/schema.test.ts"
+    },
+    {
+      "path": "tests/u6/server/startup.test.ts"
+    },
+    {
+      "path": "tests/u6/server/stores.test.ts"
+    },
+    {
+      "path": "tests/u6/server/validation.test.ts"
+    },
+    {
+      "path": "tests/u6/support/harness.ts"
+    },
+    {
+      "path": "tests/u6/support/seedBulk.ts"
+    },
+    {
+      "path": "tests/u6/timing/performance.test.ts"
+    },
+    {
+      "path": "tests/u6/web/batchChecks.test.ts"
+    },
+    {
+      "path": "tests/u6/web/batches.test.tsx"
+    },
+    {
+      "path": "tests/u6/web/support.tsx"
+    },
+    {
+      "path": "src/server/db/schema.ts"
+    },
+    {
+      "path": "src/server/logger.ts"
+    },
+    {
+      "path": "src/server/app.ts"
+    },
+    {
+      "path": "src/server/main.ts"
+    },
+    {
+      "path": "src/web/App.tsx"
+    },
+    {
+      "path": "tests/u1/server/database.test.ts"
+    },
+    {
+      "path": "tests/u4/server/guard.test.ts"
+    },
+    {
+      "path": "tests/u5/server/guard.test.ts"
+    },
+    {
+      "path": "eslint.config.js"
+    },
+    {
+      "path": "vitest.config.ts"
+    },
+    {
+      "path": "tsconfig.server.json"
+    },
+    {
+      "path": "tsconfig.web.json"
+    },
+    {
+      "path": "src/server/batch/readValue.ts"
+    }
+  ]
+}

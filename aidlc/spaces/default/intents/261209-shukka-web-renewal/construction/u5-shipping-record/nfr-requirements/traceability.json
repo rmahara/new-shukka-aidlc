@@ -1,0 +1,62 @@
+{
+  "stage": "nfr-requirements",
+  "unit": "u5-shipping-record",
+  "upstream_ids": [
+    "NFR1",
+    "NFR2",
+    "NFR3",
+    "NFR4",
+    "NFR5",
+    "NFR6",
+    "NFR7",
+    "NFR8",
+    "NFR9"
+  ],
+  "coverage": [
+    {
+      "id": "NFR1",
+      "status": "OK",
+      "target": "NFR1.10"
+    },
+    {
+      "id": "NFR2",
+      "status": "OK",
+      "target": "NFR2.7, NFR2.8, NFR2.9, NFR2.10"
+    },
+    {
+      "id": "NFR3",
+      "status": "OK",
+      "target": "NFR3.8"
+    },
+    {
+      "id": "NFR4",
+      "status": "OK",
+      "target": "NFR4.5"
+    },
+    {
+      "id": "NFR5",
+      "status": "OK",
+      "target": "NFR5.5"
+    },
+    {
+      "id": "NFR6",
+      "status": "OK",
+      "target": "NFR6.6"
+    },
+    {
+      "id": "NFR7",
+      "status": "OK",
+      "target": "NFR7.27, NFR7.28, NFR7.29, NFR7.30, NFR7.31, NFR7.32, NFR7.33"
+    },
+    {
+      "id": "NFR8",
+      "status": "OK",
+      "target": "NFR8.43, NFR8.44, NFR8.45, NFR8.46, NFR8.47, NFR8.48, NFR8.49, NFR8.50"
+    },
+    {
+      "id": "NFR9",
+      "status": "OK",
+      "target": "NFR9.10, NFR9.11, NFR9.12, NFR9.13"
+    }
+  ]
+}

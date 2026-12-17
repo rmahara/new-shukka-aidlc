@@ -1,0 +1,596 @@
+{
+  "stage": "code-generation",
+  "unit": "u3-master",
+  "upstream_ids": [
+    "AC1.2.1",
+    "AC1.2.2",
+    "AC1.2.3",
+    "AC1.2.4",
+    "AC1.2.5",
+    "AC2.1.1",
+    "AC2.1.2",
+    "AC2.1.3",
+    "AC2.1.4",
+    "AC2.1.5",
+    "AC2.2.1",
+    "AC2.2.2",
+    "AC2.2.3",
+    "AC2.2.4",
+    "AC2.2.5",
+    "AC2.2.6",
+    "AC2.3.1",
+    "AC2.3.2",
+    "AC2.3.3",
+    "AC2.3.4",
+    "AC2.3.5",
+    "AC2.4.1",
+    "AC2.4.2",
+    "AC2.4.3",
+    "AC2.4.4",
+    "NFR9.2",
+    "NFR9.3",
+    "NFR9.4",
+    "NFR9.5",
+    "NFR9.1",
+    "NFR3.6",
+    "NFR4.3",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR8.1",
+    "NFR8.20",
+    "NFR8.24",
+    "NFR8.25",
+    "NFR8.26",
+    "NFR8.13",
+    "NFR8.27",
+    "NFR8.28",
+    "NFR8.8",
+    "NFR8.29",
+    "NFR8.19",
+    "NFR8.30",
+    "NFR8.31",
+    "NFR5.3",
+    "NFR6.4",
+    "NFR7.12",
+    "NFR2.2",
+    "NFR2.3",
+    "NFR7.19",
+    "NFR7.2",
+    "NFR1.1",
+    "NFR1.2",
+    "NFR7.4",
+    "NFR7.9",
+    "NFR7.13",
+    "NFR7.14",
+    "NFR1.7",
+    "NFR1.8",
+    "NFR1.3",
+    "NFR7.15",
+    "NFR7.5",
+    "NFR7.16",
+    "NFR7.17",
+    "NFR7.8",
+    "NFR7.18",
+    "NFR1.6",
+    "BR10.1",
+    "BR10.2",
+    "BR10.3",
+    "BR10.4",
+    "BR10.5",
+    "BR10.6",
+    "BR11.1",
+    "BR11.2",
+    "BR12.1",
+    "BR12.2",
+    "BR12.3",
+    "BR12.4",
+    "BR13.2",
+    "BR13.1",
+    "BR12.5",
+    "BR14.1",
+    "BR14.2",
+    "BR14.3",
+    "BR14.4",
+    "BR14.5",
+    "BR14.6",
+    "BR15.1",
+    "BR15.2",
+    "BR15.3",
+    "BR15.4",
+    "BR16.1",
+    "BR16.2",
+    "BR16.3"
+  ],
+  "coverage": [
+    {
+      "id": "AC1.2.1",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "AC1.2.2",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "AC1.2.3",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "AC1.2.4",
+      "status": "N/A",
+      "target": "u3 の対象外（ログイン後の権限の表示は u1 へ受け渡し済み）"
+    },
+    {
+      "id": "AC1.2.5",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "AC2.1.1",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "AC2.1.2",
+      "status": "OK",
+      "target": "tests/u3/server/validation.test.ts"
+    },
+    {
+      "id": "AC2.1.3",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "AC2.1.4",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "AC2.1.5",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "AC2.2.1",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "AC2.2.2",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "AC2.2.3",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "AC2.2.4",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "AC2.2.5",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "AC2.2.6",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "AC2.3.1",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "AC2.3.2",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "AC2.3.3",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "AC2.3.4",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "AC2.3.5",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "AC2.4.1",
+      "status": "OK",
+      "target": "tests/u3/server/settingsReference.test.ts"
+    },
+    {
+      "id": "AC2.4.2",
+      "status": "N/A",
+      "target": "印字は u7（保存は tests/u3/server/settingsReference.test.ts）"
+    },
+    {
+      "id": "AC2.4.3",
+      "status": "OK",
+      "target": "tests/u3/server/settingsReference.test.ts"
+    },
+    {
+      "id": "AC2.4.4",
+      "status": "N/A",
+      "target": "印字は u7 の対象（u3 は、片方が空でも保存できることを tests/u3/server/validation.test.ts で確認）"
+    },
+    {
+      "id": "NFR9.2",
+      "status": "OK",
+      "target": "tests/u3/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.3",
+      "status": "OK",
+      "target": "tests/u3/server/stores.test.ts"
+    },
+    {
+      "id": "NFR9.4",
+      "status": "OK",
+      "target": "tests/u3/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.5",
+      "status": "OK",
+      "target": "tests/u3/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR9.1",
+      "status": "N/A",
+      "target": "u2 の対象（tests/u2/timing/performance.test.ts）"
+    },
+    {
+      "id": "NFR3.6",
+      "status": "OK",
+      "target": "src/web/master/master.css"
+    },
+    {
+      "id": "NFR4.3",
+      "status": "OK",
+      "target": "tests/u3/web/contracts.test.tsx"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "src/web/master/fields.tsx"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "tests/u3/web/mixes.test.tsx"
+    },
+    {
+      "id": "NFR8.1",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.20",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.24",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.25",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.26",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.13",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.27",
+      "status": "OK",
+      "target": "tests/u3/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR8.28",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.8",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.29",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.19",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.30",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "NFR8.31",
+      "status": "OK",
+      "target": "eslint.config.js"
+    },
+    {
+      "id": "NFR5.3",
+      "status": "OK",
+      "target": "tests/u3/support/builders.ts"
+    },
+    {
+      "id": "NFR6.4",
+      "status": "OK",
+      "target": "vitest.config.ts"
+    },
+    {
+      "id": "NFR7.12",
+      "status": "OK",
+      "target": "tests/u3/timing/performance.test.ts"
+    },
+    {
+      "id": "NFR2.2",
+      "status": "OK",
+      "target": "tests/u3/server/api.test.ts"
+    },
+    {
+      "id": "NFR2.3",
+      "status": "OK",
+      "target": "tests/u3/server/api.test.ts"
+    },
+    {
+      "id": "NFR7.19",
+      "status": "OK",
+      "target": "src/server/master/deletionGuard.ts"
+    },
+    {
+      "id": "NFR7.2",
+      "status": "N/A",
+      "target": "u1 の NFR7.2（u3 は NFR7.19 として持つ）"
+    },
+    {
+      "id": "NFR1.1",
+      "status": "OK",
+      "target": "tests/u3/server/decimalCodec.test.ts"
+    },
+    {
+      "id": "NFR1.2",
+      "status": "OK",
+      "target": "tests/u3/server/decimalCodec.test.ts"
+    },
+    {
+      "id": "NFR7.4",
+      "status": "OK",
+      "target": "tests/u3/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.9",
+      "status": "OK",
+      "target": "tests/u3/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.13",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "NFR7.14",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "NFR1.7",
+      "status": "OK",
+      "target": "tests/u3/server/decimalCodec.test.ts"
+    },
+    {
+      "id": "NFR1.8",
+      "status": "OK",
+      "target": "tests/u3/server/decimalCodec.test.ts"
+    },
+    {
+      "id": "NFR1.3",
+      "status": "OK",
+      "target": "tests/u3/server/lintRules.test.ts"
+    },
+    {
+      "id": "NFR7.15",
+      "status": "OK",
+      "target": "tests/u3/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.5",
+      "status": "OK",
+      "target": "tests/u3/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.16",
+      "status": "OK",
+      "target": "tests/u3/server/guard.test.ts"
+    },
+    {
+      "id": "NFR7.17",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "NFR7.8",
+      "status": "OK",
+      "target": "tests/u3/server/schema.test.ts"
+    },
+    {
+      "id": "NFR7.18",
+      "status": "OK",
+      "target": "README.md"
+    },
+    {
+      "id": "NFR1.6",
+      "status": "OK",
+      "target": "tests/u3/server/decimalCodec.test.ts"
+    },
+    {
+      "id": "BR10.1",
+      "status": "OK",
+      "target": "tests/u3/server/apiSecurity.test.ts"
+    },
+    {
+      "id": "BR10.2",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "BR10.3",
+      "status": "OK",
+      "target": "tests/u3/server/validation.test.ts"
+    },
+    {
+      "id": "BR10.4",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "BR10.5",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "BR10.6",
+      "status": "OK",
+      "target": "tests/u3/server/stores.test.ts"
+    },
+    {
+      "id": "BR11.1",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "BR11.2",
+      "status": "OK",
+      "target": "tests/u3/server/contractService.test.ts"
+    },
+    {
+      "id": "BR12.1",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "BR12.2",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "BR12.3",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "BR12.4",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "BR13.2",
+      "status": "OK",
+      "target": "tests/u3/server/validation.test.ts"
+    },
+    {
+      "id": "BR13.1",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "BR12.5",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "BR14.1",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "BR14.2",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "BR14.3",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "BR14.4",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "BR14.5",
+      "status": "OK",
+      "target": "tests/u3/server/binService.test.ts"
+    },
+    {
+      "id": "BR14.6",
+      "status": "OK",
+      "target": "tests/u3/server/mixService.test.ts"
+    },
+    {
+      "id": "BR15.1",
+      "status": "OK",
+      "target": "tests/u3/server/settingsReference.test.ts"
+    },
+    {
+      "id": "BR15.2",
+      "status": "OK",
+      "target": "tests/u3/server/settingsReference.test.ts"
+    },
+    {
+      "id": "BR15.3",
+      "status": "OK",
+      "target": "tests/u3/server/settingsReference.test.ts"
+    },
+    {
+      "id": "BR15.4",
+      "status": "OK",
+      "target": "tests/u3/server/settingsReference.test.ts"
+    },
+    {
+      "id": "BR16.1",
+      "status": "OK",
+      "target": "tests/u3/server/settingsReference.test.ts"
+    },
+    {
+      "id": "BR16.2",
+      "status": "OK",
+      "target": "tests/u3/server/guard.test.ts"
+    },
+    {
+      "id": "BR16.3",
+      "status": "OK",
+      "target": "tests/u3/server/guard.test.ts"
+    }
+  ]
+}

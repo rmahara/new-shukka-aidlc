@@ -1,0 +1,39 @@
+{
+  "stage": "functional-design",
+  "unit": "u7-reporting",
+  "upstream_ids": [
+    "AC6.1.1",
+    "AC6.1.2",
+    "AC6.1.3",
+    "AC6.1.4",
+    "AC6.1.5",
+    "AC6.1.6",
+    "AC6.1.7",
+    "AC6.2.1",
+    "AC6.2.2",
+    "AC6.2.3",
+    "AC6.2.4",
+    "AC6.2.5"
+  ],
+  "coverage": [
+    { "id": "AC6.1.1", "status": "OK", "target": "BR61.1, BR61.2, BR63.5, BR64.1, BR66.1" },
+    { "id": "AC6.1.2", "status": "OK", "target": "BR62.1, BR62.2, BR62.3" },
+    { "id": "AC6.1.3", "status": "OK", "target": "BR63.1, BR63.4" },
+    { "id": "AC6.1.4", "status": "OK", "target": "BR63.2, BR63.4" },
+    { "id": "AC6.1.5", "status": "OK", "target": "BR63.3, BR63.4" },
+    { "id": "AC6.1.6", "status": "OK", "target": "BR61.3, BR63.2, BR66.1" },
+    { "id": "AC6.1.7", "status": "OK", "target": "BR60.3, BR64.1, BR64.2" },
+    { "id": "AC6.2.1", "status": "OK", "target": "BR65.1, BR65.2, BR66.2" },
+    { "id": "AC6.2.2", "status": "OK", "target": "BR65.3" },
+    { "id": "AC6.2.3", "status": "OK", "target": "BR65.3" },
+    { "id": "AC6.2.4", "status": "OK", "target": "BR65.4" },
+    { "id": "AC6.2.5", "status": "OK", "target": "BR64.2, BR66.2" }
+  ],
+  "reverse": [
+    { "id": "BR60.1", "status": "N/A", "target": "権限の規則（FR7.2。一般の利用者も帳票を使える）" },
+    { "id": "BR60.2", "status": "N/A", "target": "読むだけで、表・見張り・採番を持たない（FR6.1・FR5.1 の範囲外の項目）" },
+    { "id": "BR60.4", "status": "N/A", "target": "帳票全体の失敗の扱い（FR5.6 と interaction-spec の方針。1 件でも作れなければ全体を失敗）" },
+    { "id": "BR61.4", "status": "N/A", "target": "条件の初期値（FR5.1・旧システムの条件画面の初期値）" },
+    { "id": "BR66.3", "status": "N/A", "target": "キーボード操作・不合格を色だけで示さない・狭い画面（NFR3・NFR4）" }
+  ]
+}

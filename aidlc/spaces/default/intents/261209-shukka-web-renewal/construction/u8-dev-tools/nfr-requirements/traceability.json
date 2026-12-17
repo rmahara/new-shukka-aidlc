@@ -1,0 +1,24 @@
+{
+  "stage": "nfr-requirements",
+  "unit": "u8-dev-tools",
+  "upstream_ids": ["NFR1", "NFR2", "NFR3", "NFR4", "NFR5", "NFR6", "NFR7", "NFR8", "NFR9"],
+  "coverage": [
+    { "id": "NFR1", "status": "OK", "target": "NFR1.14, NFR1.15, NFR1.16" },
+    { "id": "NFR2", "status": "OK", "target": "NFR2.17, NFR2.18, NFR2.19, NFR2.20, NFR2.21" },
+    {
+      "id": "NFR3",
+      "status": "N/A",
+      "target": "u8 は画面を持たない（アプリの外のコマンド。ADR-006）。表示・印刷の要件は u7 が受け持つ"
+    },
+    { "id": "NFR4", "status": "OK", "target": "NFR4.8" },
+    { "id": "NFR5", "status": "OK", "target": "NFR8.71, NFR8.72, NFR8.75" },
+    { "id": "NFR6", "status": "OK", "target": "NFR6.9, NFR6.10" },
+    { "id": "NFR7", "status": "OK", "target": "NFR7.50, NFR7.51, NFR7.52, NFR7.53, NFR7.54, NFR7.55, NFR7.56, NFR7.57, NFR7.58" },
+    {
+      "id": "NFR8",
+      "status": "OK",
+      "target": "NFR8.67, NFR8.68, NFR8.69, NFR8.70, NFR8.71, NFR8.72, NFR8.73, NFR8.74, NFR8.75, NFR8.76, NFR8.77"
+    },
+    { "id": "NFR9", "status": "OK", "target": "NFR9.27, NFR9.28, NFR9.29" }
+  ]
+}

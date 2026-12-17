@@ -1,0 +1,25 @@
+{
+  "stage": "code-generation",
+  "unit": "u3-master",
+  "version": 1,
+  "writes": [
+    { "path": "src/server/master/" },
+    { "path": "src/server/db/decimalCodec.ts" },
+    { "path": "src/web/master/" },
+    { "path": "tests/u3/" },
+    { "path": "src/server/db/schema.ts" },
+    { "path": "src/server/http/routeDef.ts" },
+    { "path": "src/server/logger.ts" },
+    { "path": "src/server/app.ts" },
+    { "path": "src/server/main.ts" },
+    { "path": "src/web/App.tsx" },
+    { "path": "src/web/api/client.ts" },
+    { "path": "tests/u1/server/database.test.ts" },
+    { "path": "tests/u1/web/authFlow.test.tsx" },
+    { "path": "eslint.config.js" },
+    { "path": "vitest.config.ts" },
+    { "path": "tsconfig.server.json" },
+    { "path": "tsconfig.web.json" },
+    { "path": "README.md" }
+  ]
+}
